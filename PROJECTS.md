@@ -84,7 +84,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 076 | File Organizer | Python | Starter | CLI Tools | Sort files into folders by type/date with dry run → [folder](projects/076-file-organizer/)
 - [x] 077 | Sudoku Solver | Python | Starter | Data Structures & Algorithms | Backtracking with constraint propagation → [folder](projects/077-sudoku-solver/)
 - [x] 078 | Wake-on-LAN Tool | Python | Starter | Networking | Send magic packets to devices → [folder](projects/078-wake-on-lan-tool/)
-- [ ] 079 | Inventory DB App | Java (JDBC) | Starter | Databases & Storage | Stock tracking with transactions
+- [x] 079 | Inventory DB App | Java (JDBC) | Starter | Databases & Storage | Stock tracking with transactions → [folder](projects/079-inventory-db-app/)
 - [ ] 080 | Stack Calculator (RPN) | Lua | Starter | Compilers & Interpreters | RPN with variables and functions
 - [ ] 081 | Minesweeper | Java (Swing) | Starter | Games | Flood fill reveal and difficulty levels
 - [ ] 082 | Security Headers Checker | Go | Starter | Security | Audit HTTP security headers
