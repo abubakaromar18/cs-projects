@@ -88,3 +88,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 077 | [Sudoku Solver](projects/077-sudoku-solver/) | Python | Starter |
 | 078 | [Wake-on-LAN Tool](projects/078-wake-on-lan-tool/) | Python | Starter |
 | 079 | [Inventory DB App](projects/079-inventory-db-app/) | Java | Starter |
+| 080 | [Stack Calculator (RPN)](projects/080-stack-calculator-rpn/) | Lua | Starter |

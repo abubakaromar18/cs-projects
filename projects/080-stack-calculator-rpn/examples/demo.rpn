@@ -1,0 +1,15 @@
+# demo.rpn — run with: lua main.lua examples/demo.rpn
+# Definitions must fit on one line (each line is evaluated atomically).
+: sq dup * ;
+: fact dup 1 > if dup 1 - fact * else drop 1 then ;
+: fib dup 2 < if else dup 1 - fib swap 2 - fib + then ;
+: hyp sq swap sq + sqrt ;          ( a b -- sqrt(a^2+b^2) )
+
+3 4 + 5 2 - * .                    # (3+4)*(5-2) = 21
+3 4 hyp .                          # 5
+10 fact .                          # 3628800
+20 fib .                           # 6765
+
+# compound interest: principal * (1 + rate)^years
+1000 =principal  0.05 =rate  10 =years
+principal 1 rate + years ^ * round .
