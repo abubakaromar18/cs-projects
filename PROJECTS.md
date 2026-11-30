@@ -87,7 +87,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 079 | Inventory DB App | Java (JDBC) | Starter | Databases & Storage | Stock tracking with transactions → [folder](projects/079-inventory-db-app/)
 - [x] 080 | Stack Calculator (RPN) | Lua | Starter | Compilers & Interpreters | RPN with variables and functions → [folder](projects/080-stack-calculator-rpn/)
 - [x] 081 | Minesweeper | Java (Swing) | Starter | Games | Flood fill reveal and difficulty levels → [folder](projects/081-minesweeper/)
-- [ ] 082 | Security Headers Checker | Go | Starter | Security | Audit HTTP security headers
+- [x] 082 | Security Headers Checker | Go | Starter | Security | Audit HTTP security headers → [folder](projects/082-security-headers-checker/)
 - [ ] 083 | Survey Analysis Report | R | Starter | Data Engineering & Analysis | Statistical tests and report generation
 - [ ] 084 | Calculator (Scientific) | Swift | Starter | Mobile & Desktop Apps | Expression parsing and history
 - [ ] 085 | Config Diff Tool | Go | Starter | DevOps & Cloud | Diff YAML/JSON configs semantically
