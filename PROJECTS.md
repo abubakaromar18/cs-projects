@@ -86,7 +86,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 078 | Wake-on-LAN Tool | Python | Starter | Networking | Send magic packets to devices → [folder](projects/078-wake-on-lan-tool/)
 - [x] 079 | Inventory DB App | Java (JDBC) | Starter | Databases & Storage | Stock tracking with transactions → [folder](projects/079-inventory-db-app/)
 - [x] 080 | Stack Calculator (RPN) | Lua | Starter | Compilers & Interpreters | RPN with variables and functions → [folder](projects/080-stack-calculator-rpn/)
-- [ ] 081 | Minesweeper | Java (Swing) | Starter | Games | Flood fill reveal and difficulty levels
+- [x] 081 | Minesweeper | Java (Swing) | Starter | Games | Flood fill reveal and difficulty levels → [folder](projects/081-minesweeper/)
 - [ ] 082 | Security Headers Checker | Go | Starter | Security | Audit HTTP security headers
 - [ ] 083 | Survey Analysis Report | R | Starter | Data Engineering & Analysis | Statistical tests and report generation
 - [ ] 084 | Calculator (Scientific) | Swift | Starter | Mobile & Desktop Apps | Expression parsing and history
