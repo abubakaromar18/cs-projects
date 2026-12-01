@@ -92,3 +92,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 081 | [Minesweeper](projects/081-minesweeper/) | Java | Starter |
 | 082 | [Security Headers Checker](projects/082-security-headers-checker/) | Go | Starter |
 | 083 | [Survey Analysis Report](projects/083-survey-analysis-report/) | R | Starter |
+| 084 | [Calculator (Scientific)](projects/084-calculator-scientific/) | Swift | Starter |
