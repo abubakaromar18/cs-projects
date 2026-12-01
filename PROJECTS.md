@@ -88,7 +88,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 080 | Stack Calculator (RPN) | Lua | Starter | Compilers & Interpreters | RPN with variables and functions → [folder](projects/080-stack-calculator-rpn/)
 - [x] 081 | Minesweeper | Java (Swing) | Starter | Games | Flood fill reveal and difficulty levels → [folder](projects/081-minesweeper/)
 - [x] 082 | Security Headers Checker | Go | Starter | Security | Audit HTTP security headers → [folder](projects/082-security-headers-checker/)
-- [ ] 083 | Survey Analysis Report | R | Starter | Data Engineering & Analysis | Statistical tests and report generation
+- [x] 083 | Survey Analysis Report | R | Starter | Data Engineering & Analysis | Statistical tests and report generation → [folder](projects/083-survey-analysis-report/)
 - [ ] 084 | Calculator (Scientific) | Swift | Starter | Mobile & Desktop Apps | Expression parsing and history
 - [ ] 085 | Config Diff Tool | Go | Starter | DevOps & Cloud | Diff YAML/JSON configs semantically
 - [ ] 086 | SVG Path Animator | TypeScript | Starter | Graphics & Simulation | Animate and morph SVG paths
