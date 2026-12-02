@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SVG Path Animator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>SVG Path Animator</h1>
+      <p class="sub">Morph between any two paths, draw them on, or send a marker along them.</p>
+    </header>
+
+    <section class="stage">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Animated path preview">
+        <path id="ghost-from" class="ghost" />
+        <path id="ghost-to" class="ghost to" />
+        <path id="shape" class="shape filled" />
+        <g id="follower" style="display: none">
+          <path d="M8 0 L-6 -6 L-3 0 L-6 6 Z" class="arrow" />
+        </g>
+      </svg>
+    </section>
+
+    <section class="panel">
+      <div class="transport">
+        <button id="play" type="button">Play</button>
+        <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Scrub timeline" />
+      </div>
+
+      <fieldset class="modes">
+        <legend>Mode</legend>
+        <label><input type="radio" name="mode" value="morph" checked /> Morph</label>
+        <label><input type="radio" name="mode" value="draw" /> Draw on</label>
+        <label><input type="radio" name="mode" value="follow" /> Follow path</label>
+      </fieldset>
+
+      <div class="row">
+        <label>Easing <select id="easing"></select></label>
+        <label>Duration
+          <input id="duration" type="range" min="300" max="5000" step="100" value="1600" />
+          <output id="duration-label"></output>
+        </label>
+        <label><input id="loop" type="checkbox" checked /> Loop (ping-pong)</label>
+      </div>
+
+      <div class="paths">
+        <label class="path-field">
+          <span>From <select id="from-preset"></select></span>
+          <textarea id="from-d" rows="3" spellcheck="false"></textarea>
+        </label>
+        <button id="swap" type="button" title="Swap from/to">⇄</button>
+        <label class="path-field">
+          <span>To <select id="to-preset"></select></span>
+          <textarea id="to-d" rows="3" spellcheck="false"></textarea>
+        </label>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <details>
+        <summary>Current frame <code>d</code> <button id="copy" type="button">Copy</button></summary>
+        <code id="output-d" class="output"></code>
+      </details>
+    </section>
+  </main>
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>

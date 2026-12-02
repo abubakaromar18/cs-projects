@@ -94,3 +94,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 083 | [Survey Analysis Report](projects/083-survey-analysis-report/) | R | Starter |
 | 084 | [Calculator (Scientific)](projects/084-calculator-scientific/) | Swift | Starter |
 | 085 | [Config Diff Tool](projects/085-config-diff-tool/) | Go | Starter |
+| 086 | [SVG Path Animator](projects/086-svg-path-animator/) | TypeScript | Starter |

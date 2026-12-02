@@ -91,7 +91,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 083 | Survey Analysis Report | R | Starter | Data Engineering & Analysis | Statistical tests and report generation → [folder](projects/083-survey-analysis-report/)
 - [x] 084 | Calculator (Scientific) | Swift | Starter | Mobile & Desktop Apps | Expression parsing and history → [folder](projects/084-calculator-scientific/)
 - [x] 085 | Config Diff Tool | Go | Starter | DevOps & Cloud | Diff YAML/JSON configs semantically → [folder](projects/085-config-diff-tool/)
-- [ ] 086 | SVG Path Animator | TypeScript | Starter | Graphics & Simulation | Animate and morph SVG paths
+- [x] 086 | SVG Path Animator | TypeScript | Starter | Graphics & Simulation | Animate and morph SVG paths → [folder](projects/086-svg-path-animator/)
 - [ ] 087 | Text Processing Toolkit | Perl | Starter | Functional & Polyglot | Regex-driven log reports
 - [ ] 088 | Turing Machine Simulator | JavaScript | Starter | Embedded & Emulation | Visual tape and rules
 - [ ] 089 | Probability Simulator | R | Starter | Math & Scientific Computing | Dice, cards, birthday problem
