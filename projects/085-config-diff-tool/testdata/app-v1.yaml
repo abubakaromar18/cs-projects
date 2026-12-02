@@ -1,0 +1,26 @@
+# Service config, version 1
+service:
+  name: checkout
+  replicas: 2
+  port: 8080
+  debug: false
+
+database:
+  host: db.internal
+  port: 5432
+  pool:
+    min: 2
+    max: 10
+
+features: [search, recommendations]
+
+containers:
+  - name: web
+    image: checkout:1.4.0
+    env:
+      - LOG_LEVEL=info
+  - name: sidecar
+    image: envoy:1.29
+
+metadata:
+  generated_at: "2026-11-30T09:00:00Z"
