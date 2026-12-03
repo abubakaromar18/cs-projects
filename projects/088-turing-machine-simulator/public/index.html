@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turing Machine Simulator</title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Turing Machine Simulator</h1>
+    <label>Example
+      <select id="example"></select>
+    </label>
+  </header>
+
+  <main>
+    <section class="tape-panel">
+      <div class="status-bar">
+        <span>State <strong id="state">–</strong></span>
+        <span>Steps <strong id="steps">0</strong></span>
+        <span>Head <strong id="head">0</strong></span>
+        <span id="status" class="badge">ready</span>
+      </div>
+      <div class="tape-window">
+        <div id="tape" class="tape" aria-label="tape"></div>
+        <div class="head-marker" aria-hidden="true">▲</div>
+      </div>
+      <p id="last" class="last-transition">&nbsp;</p>
+
+      <div class="controls">
+        <label>Input <input id="input" spellcheck="false"></label>
+        <button id="reset">Reset</button>
+        <button id="step">Step</button>
+        <button id="run">Run</button>
+        <button id="finish" title="Run to completion instantly">Finish</button>
+        <label>Speed <input id="speed" type="range" min="1" max="60" value="8"></label>
+      </div>
+    </section>
+
+    <section class="editor-panel">
+      <h2>Program</h2>
+      <p id="description" class="description"></p>
+      <textarea id="source" spellcheck="false" rows="18"></textarea>
+      <p id="error" class="error" role="alert"></p>
+      <h2>Rule table</h2>
+      <div class="table-wrap"><table id="rules"></table></div>
+    </section>
+  </main>
+
+  <script type="module" src="/public/app.js"></script>
+</body>
+</html>
