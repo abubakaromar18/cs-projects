@@ -1,0 +1,8 @@
+2026-12-02T09:00:00Z INFO [web] server started port=8080
+2026-12-02T09:00:05Z DEBUG [db] pool ready size=10
+2026-12-02T09:12:44Z WARN [billing] retrying charge user=42 attempt=2
+2026-12-02T09:12:47Z ERROR [billing] charge failed user=42 amount=9.99 reason="card declined"
+2026-12-02T09:30:01Z ERROR [billing] charge failed user=7 amount=19.99 reason="insufficient funds"
+2026-12-02T10:01:10+01:00 INFO [web] request handled path=/health ms=3
+2026-12-02T10:15:00Z warning [cache] eviction storm keys=1200
+2026-12-02T10:16:00Z CRITICAL [db] connection lost host=10.0.0.5

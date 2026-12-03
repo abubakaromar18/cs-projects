@@ -1,0 +1,7 @@
+Dec  2 09:00:01 web01 CRON[2201]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  2 09:47:55 web01 sshd[3101]: Failed password for invalid user admin from 203.0.113.42 port 52110 ssh2
+Dec  2 09:47:58 web01 sshd[3102]: Failed password for invalid user admin from 203.0.113.42 port 52114 ssh2
+Dec  2 09:48:02 web01 sshd[3103]: Failed password for root from 203.0.113.42 port 52120 ssh2
+Dec  2 10:02:17 web01 sshd[3150]: Accepted publickey for alice from 192.0.2.10 port 50022 ssh2
+Dec  2 10:02:17 web01 systemd-logind[512]: New session 14 of user alice.
+Dec  2 11:15:09 web01 sudo: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update

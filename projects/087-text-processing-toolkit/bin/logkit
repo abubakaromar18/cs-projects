@@ -1,0 +1,93 @@
+#!/usr/bin/env perl
+# logkit -- regex-driven log reports from the command line.
+#
+#   logkit [options] [FILE...]      (reads STDIN when no files are given)
+#
+# See `logkit --help` or README.md for details.
+
+use strict;
+use warnings;
+use FindBin;
+use lib "$FindBin::Bin/../lib";
+use Getopt::Long qw(GetOptions);
+use LogKit::Parser qw(parse_lines known_formats);
+use LogKit::Report qw(summarize filter_records render_text render_markdown render_json);
+
+my %opt = (format => 'auto', output => 'text', top => 5);
+my %field;
+
+GetOptions(
+    'format|f=s'  => \$opt{format},
+    'output|o=s'  => \$opt{output},
+    'top|n=i'     => \$opt{top},
+    'match|m=s'   => \$opt{match},
+    'exclude|x=s' => \$opt{exclude},
+    'level|l=s'   => \$opt{level},
+    'where|w=s'   => sub {
+        my ($name, $val) = @_;
+        my ($k, $re) = split /=/, $val, 2;
+        die "--where expects FIELD=REGEX, got '$val'\n" unless defined $re && length $k;
+        $field{$k} = $re;
+    },
+    'lines'       => \$opt{lines},
+    'help|h'      => \$opt{help},
+) or usage(2);
+usage(0) if $opt{help};
+
+my %valid_fmt = map { $_ => 1 } 'auto', known_formats();
+die "Unknown --format '$opt{format}' (try: @{[ sort keys %valid_fmt ]})\n"
+    unless $valid_fmt{ $opt{format} };
+
+my %renderer = (text => \&render_text, md => \&render_markdown,
+                markdown => \&render_markdown, json => \&render_json);
+my $render = $renderer{ $opt{output} }
+    or die "Unknown --output '$opt{output}' (try: text, md, json)\n";
+
+# Gather records from every input (files or STDIN).
+my (@records, $unparsed);
+$unparsed = 0;
+my @inputs = @ARGV ? @ARGV : ('-');
+for my $file (@inputs) {
+    my $fh;
+    if ($file eq '-') { $fh = \*STDIN }
+    else { open $fh, '<', $file or die "Cannot open '$file': $!\n" }
+    my ($recs, $bad) = parse_lines($fh, $opt{format});
+    push @records, @$recs;
+    $unparsed += $bad;
+}
+
+my $filtered = filter_records(\@records,
+    match => $opt{match}, exclude => $opt{exclude},
+    level => $opt{level}, field => \%field);
+
+if ($opt{lines}) {
+    # grep-like mode: print the matching raw lines instead of a report
+    print "$_->{raw}\n" for @$filtered;
+    exit(@$filtered ? 0 : 1);
+}
+
+print $render->(summarize($filtered, top => $opt{top}));
+warn "logkit: skipped $unparsed unrecognised line(s)\n" if $unparsed;
+exit 0;
+
+sub usage {
+    my ($code) = @_;
+    print <<"USAGE";
+Usage: logkit [options] [FILE...]
+
+Parse access/syslog/app logs with regexes and print a summary report.
+
+Options:
+  -f, --format NAME     auto (default), combined, syslog, app
+  -o, --output KIND     text (default), md, json
+  -n, --top N           rows in each "top" table (default 5)
+  -m, --match REGEX     keep only lines matching REGEX
+  -x, --exclude REGEX   drop lines matching REGEX
+  -l, --level LEVEL     minimum level: DEBUG, INFO, WARN, ERROR, FATAL
+  -w, --where F=REGEX   keep records whose field F matches (repeatable),
+                        e.g. --where status=^5 --where user=42
+      --lines           print matching lines instead of a report
+  -h, --help            this message
+USAGE
+    exit $code;
+}

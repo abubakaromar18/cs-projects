@@ -1,0 +1,6 @@
+*.bak
+*.swp
+blib/
+_build/
+local/
+cover_db/
