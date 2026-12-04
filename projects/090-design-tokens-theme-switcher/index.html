@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Tokens Theme Switcher</title>
+  <!--
+    Runs before first paint to avoid a "flash of the wrong theme".
+    Mirrors resolveTheme() in src/theme-manager.js.
+  -->
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('theme-preference'); } catch (e) {}
+      var themes = ['light', 'dark', 'high-contrast'];
+      var mm = window.matchMedia || function () { return { matches: false }; };
+      var theme = themes.indexOf(pref) >= 0 ? pref
+        : mm('(prefers-contrast: more)').matches ? 'high-contrast'
+        : mm('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/app.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <h1>Design Tokens Theme Switcher</h1>
+    <fieldset class="switcher" aria-describedby="switcher-hint">
+      <legend class="visually-hidden">Colour theme</legend>
+      <label><input type="radio" name="theme" value="system"> System</label>
+      <label><input type="radio" name="theme" value="light"> Light</label>
+      <label><input type="radio" name="theme" value="dark"> Dark</label>
+      <label><input type="radio" name="theme" value="high-contrast"> High contrast</label>
+    </fieldset>
+    <p id="switcher-hint" class="hint">
+      Shortcut: <kbd>Alt</kbd> + <kbd>T</kbd> cycles themes.
+      <span id="theme-status" role="status" aria-live="polite"></span>
+    </p>
+  </header>
+
+  <main id="main">
+    <section class="card" aria-labelledby="preview-title">
+      <h2 id="preview-title">Component preview</h2>
+      <p>Every colour, border and shadow on this page comes from a CSS custom
+        property. Switching theme only changes <code>data-theme</code> on
+        <code>&lt;html&gt;</code>; no component CSS changes.
+        Read more in the <a href="#tokens-title">token table</a>.</p>
+
+      <div class="row">
+        <button class="btn btn-primary" type="button">Primary</button>
+        <button class="btn" type="button">Secondary</button>
+        <button class="btn" type="button" disabled>Disabled</button>
+      </div>
+
+      <form class="form" onsubmit="return false">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" autocomplete="off">
+        <label class="check"><input type="checkbox" checked> Send me release notes</label>
+      </form>
+
+      <div class="alerts">
+        <p class="alert alert-success"><strong>Saved.</strong> Your settings were updated.</p>
+        <p class="alert alert-warning"><strong>Heads up.</strong> Your trial ends in 3 days.</p>
+        <p class="alert alert-danger"><strong>Error.</strong> Could not reach the server.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="audit-title">
+      <h2 id="audit-title">Live contrast audit</h2>
+      <p class="muted">Required colour pairs for the active theme, checked against
+        its WCAG target (<span id="audit-target"></span>).</p>
+      <div class="table-wrap">
+        <table class="audit">
+          <thead>
+            <tr><th scope="col">Foreground</th><th scope="col">Background</th><th scope="col">Sample</th><th scope="col">Ratio</th><th scope="col">Result</th></tr>
+          </thead>
+          <tbody id="audit-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="tokens-title">
+      <h2 id="tokens-title">Colour tokens</h2>
+      <p class="muted">Read back from the computed style, so this is what the browser is really using.</p>
+      <ul class="swatches" id="swatches"></ul>
+    </section>
+  </main>
+</body>
+</html>

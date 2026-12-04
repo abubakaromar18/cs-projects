@@ -98,3 +98,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 087 | [Text Processing Toolkit](projects/087-text-processing-toolkit/) | Perl | Starter |
 | 088 | [Turing Machine Simulator](projects/088-turing-machine-simulator/) | JavaScript | Starter |
 | 089 | [Probability Simulator](projects/089-probability-simulator/) | R | Starter |
+| 090 | [Design Tokens Theme Switcher](projects/090-design-tokens-theme-switcher/) | CSS + JS | Starter |

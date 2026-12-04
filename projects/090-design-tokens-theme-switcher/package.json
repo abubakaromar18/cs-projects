@@ -1,0 +1,17 @@
+{
+  "name": "design-tokens-theme-switcher",
+  "version": "1.0.0",
+  "description": "Light/dark/high-contrast theming via CSS custom properties generated from design tokens, with a WCAG contrast audit",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-css.js",
+    "check": "node scripts/build-css.js --check",
+    "start": "node scripts/build-css.js && node scripts/serve.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

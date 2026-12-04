@@ -95,7 +95,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 087 | Text Processing Toolkit | Perl | Starter | Functional & Polyglot | Regex-driven log reports → [folder](projects/087-text-processing-toolkit/)
 - [x] 088 | Turing Machine Simulator | JavaScript | Starter | Embedded & Emulation | Visual tape and rules → [folder](projects/088-turing-machine-simulator/)
 - [x] 089 | Probability Simulator | R | Starter | Math & Scientific Computing | Dice, cards, birthday problem → [folder](projects/089-probability-simulator/)
-- [ ] 090 | Design Tokens Theme Switcher | CSS + JS | Starter | Web Frontend | Light/dark/high-contrast theming via CSS variables
+- [x] 090 | Design Tokens Theme Switcher | CSS + JS | Starter | Web Frontend | Light/dark/high-contrast theming via CSS variables → [folder](projects/090-design-tokens-theme-switcher/)
 - [ ] 091 | Tree Clone | C | Starter | CLI Tools | Directory tree printer with depth and filters
 - [ ] 092 | N-Queens Visualizer | Python | Starter | Data Structures & Algorithms | Backtracking visualized step by step
 - [ ] 093 | DHCP Lease Viewer | Go | Starter | Networking | Parse and display DHCP leases
