@@ -97,3 +97,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 086 | [SVG Path Animator](projects/086-svg-path-animator/) | TypeScript | Starter |
 | 087 | [Text Processing Toolkit](projects/087-text-processing-toolkit/) | Perl | Starter |
 | 088 | [Turing Machine Simulator](projects/088-turing-machine-simulator/) | JavaScript | Starter |
+| 089 | [Probability Simulator](projects/089-probability-simulator/) | R | Starter |

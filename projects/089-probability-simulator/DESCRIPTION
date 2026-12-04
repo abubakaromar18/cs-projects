@@ -1,0 +1,13 @@
+Package: probsim
+Title: Monte Carlo Probability Simulator for Dice, Cards and Birthdays
+Version: 0.1.0
+Description: Simulates classic probability puzzles (dice sums, de Mere's
+    problem, the coupon collector, poker hands, the birthday problem) and
+    compares every simulated estimate with its exact closed-form answer,
+    reporting Wilson confidence intervals and chi-square goodness of fit.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: graphics, grDevices, stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
