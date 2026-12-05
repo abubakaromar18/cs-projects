@@ -97,7 +97,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 089 | Probability Simulator | R | Starter | Math & Scientific Computing | Dice, cards, birthday problem → [folder](projects/089-probability-simulator/)
 - [x] 090 | Design Tokens Theme Switcher | CSS + JS | Starter | Web Frontend | Light/dark/high-contrast theming via CSS variables → [folder](projects/090-design-tokens-theme-switcher/)
 - [x] 091 | Tree Clone | C | Starter | CLI Tools | Directory tree printer with depth and filters → [folder](projects/091-tree-clone/)
-- [ ] 092 | N-Queens Visualizer | Python | Starter | Data Structures & Algorithms | Backtracking visualized step by step
+- [x] 092 | N-Queens Visualizer | Python | Starter | Data Structures & Algorithms | Backtracking visualized step by step → [folder](projects/092-n-queens-visualizer/)
 - [ ] 093 | DHCP Lease Viewer | Go | Starter | Networking | Parse and display DHCP leases
 - [ ] 094 | Wordle Clone | Svelte | Starter | Games | Daily word, share results
 - [ ] 095 | Steganography Tool | Python | Starter | Security | Hide text in image LSBs
