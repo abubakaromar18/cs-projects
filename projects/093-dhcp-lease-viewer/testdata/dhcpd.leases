@@ -1,0 +1,65 @@
+# The format of this file is documented in the dhcpd.leases(5) manual page.
+# This lease file was written by isc-dhcp-4.4.3
+# Sample data for the DHCP Lease Viewer (all addresses are private).
+
+# authoring-byte-order entry is generated, DO NOT DELETE
+authoring-byte-order little-endian;
+
+server-duid "\000\001\000\001)\223\214\020RT\000\022\064V";
+
+lease 192.168.1.100 {
+  starts 4 2026/12/03 08:00:00;
+  ends 4 2026/12/03 20:00:00;
+  cltt 4 2026/12/03 08:00:00;
+  binding state active;
+  next binding state free;
+  rewind binding state free;
+  hardware ethernet 3c:22:fb:1a:2b:3c;
+  uid "\001<\"\373\032+<";
+  client-hostname "omars-laptop";
+}
+lease 192.168.1.101 {
+  starts 3 2026/12/02 09:15:00;
+  ends 5 2026/12/04 09:15:00;
+  cltt 3 2026/12/02 09:15:00;
+  binding state active;
+  next binding state free;
+  hardware ethernet b8:27:eb:0:a:1;
+  client-hostname "raspberrypi";
+}
+lease 192.168.1.102 {
+  starts 1 2026/11/30 12:00:00;
+  ends 1 2026/11/30 13:00:00;
+  tstp 1 2026/11/30 13:00:00;
+  cltt 1 2026/11/30 12:00:00;
+  binding state free;
+  hardware ethernet f0:18:98:aa:bb:cc;
+}
+lease 192.168.1.103 {
+  starts 4 2026/12/03 06:00:00;
+  ends 4 2026/12/03 10:00:00;
+  cltt 4 2026/12/03 06:00:00;
+  binding state active;
+  hardware ethernet 00:1a:11:fe:dc:ba;
+  client-hostname "chromecast";
+}
+lease 192.168.1.150 {
+  starts 4 2026/12/03 07:30:00;
+  ends never;
+  binding state active;
+  hardware ethernet 00:11:32:de:ad:01;
+  client-hostname "nas";
+  on commit {
+    set clip = binary-to-ascii(10, 8, ".", leased-address);
+  }
+}
+# The laptop renewed: this later entry supersedes the first one above.
+lease 192.168.1.100 {
+  starts 4 2026/12/03 11:00:00;
+  ends 4 2026/12/03 23:00:00;
+  cltt 4 2026/12/03 11:00:00;
+  binding state active;
+  next binding state free;
+  hardware ethernet 3c:22:fb:1a:2b:3c;
+  client-hostname "omars-laptop";
+}

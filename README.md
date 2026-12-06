@@ -101,3 +101,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 090 | [Design Tokens Theme Switcher](projects/090-design-tokens-theme-switcher/) | CSS + JS | Starter |
 | 091 | [Tree Clone](projects/091-tree-clone/) | C | Starter |
 | 092 | [N-Queens Visualizer](projects/092-n-queens-visualizer/) | Python | Starter |
+| 093 | [DHCP Lease Viewer](projects/093-dhcp-lease-viewer/) | Go | Starter |
