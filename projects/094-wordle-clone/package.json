@@ -1,0 +1,20 @@
+{
+  "name": "wordle-clone",
+  "version": "1.0.0",
+  "description": "A daily five-letter word game with stats, hard mode and emoji sharing — built with Svelte 5",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "svelte": "^5.58.0",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  }
+}
