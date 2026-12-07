@@ -100,7 +100,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 092 | N-Queens Visualizer | Python | Starter | Data Structures & Algorithms | Backtracking visualized step by step → [folder](projects/092-n-queens-visualizer/)
 - [x] 093 | DHCP Lease Viewer | Go | Starter | Networking | Parse and display DHCP leases → [folder](projects/093-dhcp-lease-viewer/)
 - [x] 094 | Wordle Clone | Svelte | Starter | Games | Daily word, share results → [folder](projects/094-wordle-clone/)
-- [ ] 095 | Steganography Tool | Python | Starter | Security | Hide text in image LSBs
+- [x] 095 | Steganography Tool | Python | Starter | Security | Hide text in image LSBs → [folder](projects/095-steganography-tool/)
 - [ ] 096 | Excel Report Automation | Python (openpyxl) | Starter | Data Engineering & Analysis | Generate formatted reports
 - [ ] 097 | Nginx Config Generator | TypeScript | Starter | DevOps & Cloud | Generate configs from form
 - [ ] 098 | Spring-Mass Simulator | Python | Starter | Graphics & Simulation | Interactive physics demo

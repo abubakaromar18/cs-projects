@@ -103,3 +103,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 092 | [N-Queens Visualizer](projects/092-n-queens-visualizer/) | Python | Starter |
 | 093 | [DHCP Lease Viewer](projects/093-dhcp-lease-viewer/) | Go | Starter |
 | 094 | [Wordle Clone](projects/094-wordle-clone/) | Svelte | Starter |
+| 095 | [Steganography Tool](projects/095-steganography-tool/) | Python | Starter |
