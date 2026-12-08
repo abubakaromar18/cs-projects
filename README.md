@@ -105,3 +105,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 094 | [Wordle Clone](projects/094-wordle-clone/) | Svelte | Starter |
 | 095 | [Steganography Tool](projects/095-steganography-tool/) | Python | Starter |
 | 096 | [Excel Report Automation](projects/096-excel-report-automation/) | Python (openpyxl) | Starter |
+| 097 | [Nginx Config Generator](projects/097-nginx-config-generator/) | TypeScript | Starter |

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nginx Config Generator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Nginx Config Generator</h1>
+    <p>Fill in the form; the config on the right updates as you type. Always check it with <code>nginx -t</code> before reloading.</p>
+  </header>
+
+  <main>
+    <form id="site-form" autocomplete="off" novalidate>
+      <label class="wide">Start from a preset
+        <select id="preset"></select>
+      </label>
+
+      <fieldset>
+        <legend>Site</legend>
+        <label>Type
+          <select name="kind">
+            <option value="static">Static site</option>
+            <option value="spa">Single-page app</option>
+            <option value="proxy">Reverse proxy / load balancer</option>
+          </select>
+        </label>
+        <label>Server names <small>space separated</small>
+          <input name="serverNames" placeholder="example.com www.example.com">
+        </label>
+        <label>HTTP port <input name="listenPort" type="number" min="1" max="65535"></label>
+        <label class="check"><input name="ipv6" type="checkbox"> Listen on IPv6</label>
+      </fieldset>
+
+      <fieldset data-show="files">
+        <legend>Files</legend>
+        <label>Document root <input name="root" placeholder="/var/www/example.com/public"></label>
+        <label>Index file <input name="index" placeholder="index.html"></label>
+        <label class="check"><input name="staticCaching" type="checkbox"> Cache static assets for 30 days</label>
+      </fieldset>
+
+      <fieldset data-show="proxy">
+        <legend>Backends</legend>
+        <label class="wide">Upstream servers <small>one per line: host:port [weight=N] [backup]</small>
+          <textarea name="upstreams" rows="4" placeholder="127.0.0.1:3000"></textarea>
+        </label>
+        <label>Load balancing
+          <select name="lbMethod">
+            <option value="round_robin">Round robin</option>
+            <option value="least_conn">Least connections</option>
+            <option value="ip_hash">IP hash (sticky)</option>
+          </select>
+        </label>
+        <label>Keep-alive connections <input name="keepalive" type="number" min="0" max="1024"></label>
+        <label class="check"><input name="websocket" type="checkbox"> WebSocket support</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>HTTPS</legend>
+        <label class="check"><input name="tls" type="checkbox"> Enable TLS</label>
+        <div data-show="tls" class="group">
+          <label>Certificate <input name="certificate" placeholder="defaults to Let's Encrypt path"></label>
+          <label>Private key <input name="certificateKey" placeholder="defaults to Let's Encrypt path"></label>
+          <label>HTTPS port <input name="httpsPort" type="number" min="1" max="65535"></label>
+          <label class="check"><input name="redirectHttp" type="checkbox"> Redirect HTTP → HTTPS</label>
+          <label class="check"><input name="http2" type="checkbox"> HTTP/2</label>
+          <label class="check"><input name="hsts" type="checkbox"> HSTS (2 years)</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Hardening &amp; performance</legend>
+        <label class="check"><input name="gzip" type="checkbox"> Gzip compression</label>
+        <label class="check"><input name="securityHeaders" type="checkbox"> Security headers</label>
+        <label>Max upload size <input name="clientMaxBodySize" placeholder="e.g. 10m"></label>
+        <label>Rate limit (req/s, 0 = off) <input name="rateLimit" type="number" min="0"></label>
+        <label>Burst <input name="rateBurst" type="number" min="0"></label>
+        <label>Access log <input name="accessLog" placeholder="default, off, or a path"></label>
+        <label>Target nginx version <input name="targetVersion" placeholder="1.25.1"></label>
+      </fieldset>
+    </form>
+
+    <section class="result">
+      <div class="toolbar">
+        <h2>Generated config</h2>
+        <button id="copy" type="button">Copy</button>
+        <button id="download" type="button">Download</button>
+      </div>
+      <ul id="messages" aria-live="polite"></ul>
+      <pre><code id="output"></code></pre>
+    </section>
+  </main>
+
+  <script type="module" src="/dist/web/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "preset": "reverse-proxy",
+  "serverNames": ["myapp.example.com", "www.myapp.example.com"],
+  "upstreams": ["127.0.0.1:3000 weight=2", "127.0.0.1:3001"],
+  "lbMethod": "least_conn",
+  "websocket": true,
+  "clientMaxBodySize": "25m",
+  "rateLimit": 20,
+  "rateBurst": 40
+}

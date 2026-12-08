@@ -102,7 +102,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 094 | Wordle Clone | Svelte | Starter | Games | Daily word, share results → [folder](projects/094-wordle-clone/)
 - [x] 095 | Steganography Tool | Python | Starter | Security | Hide text in image LSBs → [folder](projects/095-steganography-tool/)
 - [x] 096 | Excel Report Automation | Python (openpyxl) | Starter | Data Engineering & Analysis | Generate formatted reports → [folder](projects/096-excel-report-automation/)
-- [ ] 097 | Nginx Config Generator | TypeScript | Starter | DevOps & Cloud | Generate configs from form
+- [x] 097 | Nginx Config Generator | TypeScript | Starter | DevOps & Cloud | Generate configs from form → [folder](projects/097-nginx-config-generator/)
 - [ ] 098 | Spring-Mass Simulator | Python | Starter | Graphics & Simulation | Interactive physics demo
 - [ ] 099 | Nim CLI Tool | Nim | Starter | Functional & Polyglot | Fast file utility
 - [ ] 100 | Collatz Explorer | Go | Starter | Math & Scientific Computing | Sequence stats and charts

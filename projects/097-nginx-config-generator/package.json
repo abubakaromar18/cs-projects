@@ -1,0 +1,25 @@
+{
+  "name": "nginx-config-generator",
+  "version": "1.0.0",
+  "description": "Generate validated, production-style nginx server configs from a web form or the command line",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "nginx-gen": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build --silent && node dist/serve.js",
+    "cli": "npm run build --silent && node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test \"build-test/test/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
