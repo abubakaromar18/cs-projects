@@ -105,7 +105,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 097 | Nginx Config Generator | TypeScript | Starter | DevOps & Cloud | Generate configs from form → [folder](projects/097-nginx-config-generator/)
 - [x] 098 | Spring-Mass Simulator | Python | Starter | Graphics & Simulation | Interactive physics demo → [folder](projects/098-spring-mass-simulator/)
 - [x] 099 | Nim CLI Tool | Nim | Starter | Functional & Polyglot | Fast file utility → [folder](projects/099-nim-cli-tool/)
-- [ ] 100 | Collatz Explorer | Go | Starter | Math & Scientific Computing | Sequence stats and charts
+- [x] 100 | Collatz Explorer | Go | Starter | Math & Scientific Computing | Sequence stats and charts → [folder](projects/100-collatz-explorer/)
 - [ ] 101 | Pomodoro CLI | Python | Starter | CLI Tools | Terminal timer with notifications and logs
 - [ ] 102 | Game of Life | Haskell | Starter | Games | Infinite grid with patterns
 - [ ] 103 | ASCII Art Converter | Go | Starter | Graphics & Simulation | Images to ASCII with color
