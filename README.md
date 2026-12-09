@@ -107,3 +107,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 096 | [Excel Report Automation](projects/096-excel-report-automation/) | Python (openpyxl) | Starter |
 | 097 | [Nginx Config Generator](projects/097-nginx-config-generator/) | TypeScript | Starter |
 | 098 | [Spring-Mass Simulator](projects/098-spring-mass-simulator/) | Python | Starter |
+| 099 | [Nim CLI Tool](projects/099-nim-cli-tool/) | Nim | Starter |

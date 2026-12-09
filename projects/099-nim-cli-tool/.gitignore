@@ -1,0 +1,7 @@
+# build outputs
+/nimf
+/bin/
+nimcache/
+tests/test_all
+tests/*.exe
+*.exe
