@@ -109,3 +109,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 098 | [Spring-Mass Simulator](projects/098-spring-mass-simulator/) | Python | Starter |
 | 099 | [Nim CLI Tool](projects/099-nim-cli-tool/) | Nim | Starter |
 | 100 | [Collatz Explorer](projects/100-collatz-explorer/) | Go | Starter |
+| 101 | [Pomodoro CLI](projects/101-pomodoro-cli/) | Python | Starter |
