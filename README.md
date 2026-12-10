@@ -110,3 +110,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 099 | [Nim CLI Tool](projects/099-nim-cli-tool/) | Nim | Starter |
 | 100 | [Collatz Explorer](projects/100-collatz-explorer/) | Go | Starter |
 | 101 | [Pomodoro CLI](projects/101-pomodoro-cli/) | Python | Starter |
+| 102 | [Game of Life](projects/102-game-of-life/) | Haskell | Starter |

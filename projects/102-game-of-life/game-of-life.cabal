@@ -1,0 +1,38 @@
+cabal-version:      2.4
+name:               game-of-life
+version:            0.1.0.0
+synopsis:           Conway's Game of Life on an unbounded sparse grid
+license:            MIT
+build-type:         Simple
+extra-source-files: README.md
+                    patterns/*.rle
+                    patterns/*.cells
+
+common shared
+    default-language: Haskell2010
+    ghc-options:      -Wall
+    build-depends:    base >=4.14 && <5,
+                      containers >=0.6 && <0.8
+
+library
+    import:           shared
+    hs-source-dirs:   src
+    exposed-modules:  Life
+                      Patterns
+                      Render
+
+executable life
+    import:           shared
+    hs-source-dirs:   app
+    main-is:          Main.hs
+    build-depends:    game-of-life
+    ghc-options:      -O2
+
+test-suite spec
+    import:           shared
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Spec.hs
+    build-depends:    game-of-life,
+                      HUnit >=1.6,
+                      QuickCheck >=2.13

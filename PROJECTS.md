@@ -107,7 +107,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 099 | Nim CLI Tool | Nim | Starter | Functional & Polyglot | Fast file utility → [folder](projects/099-nim-cli-tool/)
 - [x] 100 | Collatz Explorer | Go | Starter | Math & Scientific Computing | Sequence stats and charts → [folder](projects/100-collatz-explorer/)
 - [x] 101 | Pomodoro CLI | Python | Starter | CLI Tools | Terminal timer with notifications and logs → [folder](projects/101-pomodoro-cli/)
-- [ ] 102 | Game of Life | Haskell | Starter | Games | Infinite grid with patterns
+- [x] 102 | Game of Life | Haskell | Starter | Games | Infinite grid with patterns → [folder](projects/102-game-of-life/)
 - [ ] 103 | ASCII Art Converter | Go | Starter | Graphics & Simulation | Images to ASCII with color
 - [ ] 104 | COBOL Payroll | COBOL | Starter | Functional & Polyglot | Classic batch payroll report
 - [ ] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation
