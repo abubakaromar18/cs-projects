@@ -1,0 +1,7 @@
+ LINE  REASON                    RECORD IMAGE
+-------------------------------------------------------------------------------------
+    9  INVALID PAY TYPE          200333Nora Lindqvist           OPS X0000023000400004
+   16  HOURS EXCEED 168          100999Night Owl                ENG H0000030001750000
+   27  MISSING EMPLOYEE NAME     300512                         SALEH0000018000400000
+   28  INVALID EMPLOYEE ID       00A123Bad Id Record            OPSH00000200000400000
+   29  INVALID 401(K) PERCENT    200401Leo Marsh                OPS S0064000000000075

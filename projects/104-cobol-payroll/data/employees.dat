@@ -1,0 +1,29 @@
+* Sample weekly payroll input - EMPREC layout (see copybooks/EMPREC.cpy)
+*ID---NAME---------------------DEPTTRATE-----HOURS%%
+*
+100412Ada Lovelace             ENG S0145600000000010
+300118Marco Bellini            SALEH0000019750440003
+100207Grace Hopper             ENG S0156000000000015
+200031Tomas Okafor             OPS H0000022400400005
+100388Linus Varga              ENG H0000048000465006
+200333Nora Lindqvist           OPS X0000023000400004
+100155Edsger Dijkstra          ENG S0132000000000008
+200077Priya Raman              OPS H0000021100520000
+100901Barbara Liskov           ENG S0149500000000012
+300240Hannah Weiss             SALES0058500000000004
+100650Ken Thompson             ENG H0000055250380010
+
+100999Night Owl                ENG H0000030001750000
+100520Margaret Hamilton        ENG S0162000000000020
+200145Diego Alvarez            OPS H0000018600367502
+100733Donald Knuth             ENG S0140400000000009
+300377Yuki Tanaka              SALEH0000020500412506
+100810Frances Allen            ENG H0000052000400007
+100299Alan Kay                 ENG S0128700000000005
+200290Sofia Petrova            OPS S0061100000000006
+100066John Backus              ENG S0137800000000011
+300455Omar Haddad              SALEH0000019000300000
+100944Radia Perlman            ENG H0000050800480008
+300512                         SALEH0000018000400000
+00A123Bad Id Record            OPSH00000200000400000
+200401Leo Marsh                OPS S0064000000000075
