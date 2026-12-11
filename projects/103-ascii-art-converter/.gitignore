@@ -1,0 +1,6 @@
+# build output
+/bin/
+# coverage
+coverage.out
+# generated HTML renders
+*.html

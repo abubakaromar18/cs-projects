@@ -108,7 +108,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 100 | Collatz Explorer | Go | Starter | Math & Scientific Computing | Sequence stats and charts → [folder](projects/100-collatz-explorer/)
 - [x] 101 | Pomodoro CLI | Python | Starter | CLI Tools | Terminal timer with notifications and logs → [folder](projects/101-pomodoro-cli/)
 - [x] 102 | Game of Life | Haskell | Starter | Games | Infinite grid with patterns → [folder](projects/102-game-of-life/)
-- [ ] 103 | ASCII Art Converter | Go | Starter | Graphics & Simulation | Images to ASCII with color
+- [x] 103 | ASCII Art Converter | Go | Starter | Graphics & Simulation | Images to ASCII with color → [folder](projects/103-ascii-art-converter/)
 - [ ] 104 | COBOL Payroll | COBOL | Starter | Functional & Polyglot | Classic batch payroll report
 - [ ] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation
 - [ ] 106 | Shell History Analyzer | Python | Starter | CLI Tools | Top commands, time patterns, suggested aliases
