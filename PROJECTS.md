@@ -110,7 +110,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 102 | Game of Life | Haskell | Starter | Games | Infinite grid with patterns → [folder](projects/102-game-of-life/)
 - [x] 103 | ASCII Art Converter | Go | Starter | Graphics & Simulation | Images to ASCII with color → [folder](projects/103-ascii-art-converter/)
 - [x] 104 | COBOL Payroll | COBOL | Starter | Functional & Polyglot | Classic batch payroll report → [folder](projects/104-cobol-payroll/)
-- [ ] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation
+- [x] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation → [folder](projects/105-markov-chain-text-generator/)
 - [ ] 106 | Shell History Analyzer | Python | Starter | CLI Tools | Top commands, time patterns, suggested aliases
 - [ ] 107 | Text RPG | C# | Starter | Games | Stats, inventory, save/load
 - [ ] 108 | Generative Art Studio | p5.js | Starter | Graphics & Simulation | Seeded generative sketches

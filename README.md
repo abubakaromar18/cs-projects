@@ -113,3 +113,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 102 | [Game of Life](projects/102-game-of-life/) | Haskell | Starter |
 | 103 | [ASCII Art Converter](projects/103-ascii-art-converter/) | Go | Starter |
 | 104 | [COBOL Payroll](projects/104-cobol-payroll/) | COBOL | Starter |
+| 105 | [Markov Chain Text Generator](projects/105-markov-chain-text-generator/) | Python | Starter |
