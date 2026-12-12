@@ -1,0 +1,12 @@
+- cmd: cd ~/projects
+  when: 1764590400
+- cmd: git status
+  when: 1764590460
+- cmd: git log --oneline
+  when: 1764590520
+  paths:
+    - --oneline
+- cmd: echo hello\nworld
+  when: 1764590580
+- cmd: git status
+  when: 1764590640

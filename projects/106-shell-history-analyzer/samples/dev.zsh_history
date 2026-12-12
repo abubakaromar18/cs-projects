@@ -1,0 +1,735 @@
+: 1793610390:3;git status
+: 1793610488:2;git diff --staged
+: 1793610669:3;git commit -m "wip"
+: 1793610745:1;cd ~/code/shop
+: 1793610796:3;git commit -m "fix tests"
+: 1793610890:2;git status
+: 1793610979:1;make lint
+: 1793611019:0;git diff --staged
+: 1793611047:0;cd ~/code/shop
+: 1793611237:2;git add -A
+: 1793611355:2;ls -la
+: 1793611515:3;git commit -m "fix tests"
+: 1793611628:1;git commit -m "wip"
+: 1793611758:1;git commit -m "wip"
+: 1793611811:1;git push origin main
+: 1793611849:1;git push origin main
+: 1793655565:3;terraform plan -out tf.plan
+: 1793655624:1;kubectl describe pod api-7d9 -n staging
+: 1793655790:3;docker compose logs -f api
+: 1793655987:1;ls -la
+: 1793656033:2;kubectl get pods -n staging
+: 1793656175:0;docker compose logs -f api
+: 1793656376:3;docker compose down
+: 1793656507:1;docker compose logs -f api
+: 1793656652:0;vim src/app.py
+: 1793656712:0;npm install
+: 1793656908:2;git diff --staged
+: 1793656970:1;make test
+: 1793657176:0;git status
+: 1793657198:2;docker compose down
+: 1793657374:2;npm run dev
+: 1793657612:2;git status
+: 1793657825:3;git checkout -b feature/search
+: 1793657961:0;docker compose down
+: 1793658043:0;git commit -m "fix tests"
+: 1793658009:1;git commit -m "wip"
+: 1793658022:0;kubectl get pods -n staging
+: 1793658162:2;git add -A
+: 1793658348:2;npm run dev
+: 1793658384:0;cd ..
+: 1793658600:0;git commit -m "fix tests"
+: 1793658635:2;git add -A
+: 1793658796:0;docker compose logs -f api
+: 1793658176:3;make test
+: 1793658241:2;kubectl get pods -n staging
+: 1793658383:0;git pull --rebase
+: 1793658615:3;git diff --staged
+: 1793658634:2;vim src/app.py
+: 1793658677:3;npm install
+: 1793658786:0;git commit -m "fix tests"
+: 1793658991:2;npm run dev
+: 1793659191:1;cd ..
+: 1793659282:2;cd ~/code/shop
+: 1793659422:1;git status
+: 1793659520:3;git add -A
+: 1793659638:1;git checkout -b feature/search
+: 1793659869:0;git add -A
+: 1793659881:0;kubectl logs -f deploy/api -n staging
+: 1793660036:3;kubectl get pods -n staging
+: 1793660160:0;ls -la
+: 1793660316:1;git pull --rebase
+: 1793699802:3;kubectl get pods -n staging
+: 1793699810:2;git status
+: 1793699999:0;docker compose up -d
+: 1793700017:0;cd ~/code/shop
+: 1793700244:3;git status
+: 1793700317:2;code .
+: 1793700439:2;git add -A
+: 1793700641:1;code .
+: 1793700776:0;ps aux | grep python | head
+: 1793700815:2;kubectl describe pod api-7d9 -n staging
+: 1793700940:0;docker compose down
+: 1793700953:2;git commit -m "wip"
+: 1793701028:0;git push origin main
+: 1793701046:3;git status
+: 1793701206:2;git status
+: 1793701432:0;git log --oneline --graph -20
+: 1793702540:3;kubectl get pods -n staging
+: 1793702656:1;git checkout -b feature/search
+: 1793702780:3;git add -A
+: 1793702914:2;cd ..
+: 1793703060:3;make lint
+: 1793703075:0;make lint
+: 1793703307:1;git status
+: 1793703447:3;docker compose up -d
+: 1793703658:1;cd ~/code/shop
+: 1793703893:0;git push origin main
+: 1793714236:3;kubectl get pods -n staging
+: 1793714329:1;ls -la
+: 1793714358:1;npm install
+: 1793714424:3;git log --oneline --graph -20
+: 1793714648:3;git add -A
+: 1793714687:1;make test
+: 1793714926:2;docker ps -a
+: 1793714983:0;vim src/app.py
+: 1793715138:1;ls -la
+: 1793715356:0;git checkout -b feature/search
+: 1793797943:2;kubectl describe pod api-7d9 -n staging
+: 1793798095:1;ssh deploy@staging.internal
+: 1793798305:1;npm run dev
+: 1793798427:1;code .
+: 1793798562:1;docker ps -a
+: 1793798618:1;cd ~/code/shop
+: 1793798726:2;git checkout -b feature/search
+: 1793798806:1;python -m pytest -q
+: 1793798901:0;git status
+: 1793799019:2;git checkout -b feature/search
+: 1793799032:2;git commit -m "wip"
+: 1793799053:1;tar -czf backup.tgz data/
+: 1793799154:3;python -m pytest -q
+: 1793799311:2;git diff --staged
+: 1793799519:1;kubectl logs -f deploy/api -n staging
+: 1793799689:3;docker compose down
+: 1793799872:3;make test
+: 1793799984:0;git commit -m "fix tests"
+: 1793800371:1;git status
+: 1793800475:1;docker compose down
+: 1793800659:0;ls -la
+: 1793800809:0;git commit -m "wip"
+: 1793800909:1;git status
+: 1793801128:3;kubectl get pods -n staging
+: 1793801320:1;cd ~/code/shop
+: 1793801448:0;git status
+: 1793801519:1;git pull --rebase
+: 1793801753:1;git add -A
+: 1793801841:2;git commit -m "fix tests"
+: 1793801952:3;docker compose up -d
+: 1793802133:0;kubectl get pods -n staging
+: 1793802319:0;ps aux | grep python | head
+: 1793802526:2;terraform plan -out tf.plan
+: 1793870152:2;git status
+: 1793870207:1;docker compose up -d
+: 1793870429:0;cd ..
+: 1793870556:3;git push origin main
+: 1793870569:2;git push origin main
+: 1793870586:1;cd ~/code/shop
+: 1793870624:1;git log --oneline --graph -20
+: 1793870666:0;git add -A
+: 1793870691:3;docker compose up -d
+: 1793870887:2;git commit -m "wip"
+: 1793870998:1;python -m pytest -q
+: 1793871235:3;git commit -m "wip"
+: 1793871346:3;git log --oneline --graph -20
+: 1793871565:1;docker compose logs -f api
+: 1793871690:3;docker compose logs -f api
+: 1793871904:1;git status
+: 1793872111:3;git push origin main
+: 1793872283:0;git pull --rebase
+: 1793872468:2;git commit -m "fix tests"
+: 1793872597:0;kubectl logs -f deploy/api -n staging
+: 1793872708:2;git status
+: 1793873163:3;kubectl get pods -n staging
+: 1793873189:3;git commit -m "wip"
+: 1793873195:3;terraform plan -out tf.plan
+: 1793873383:3;git commit -m "wip"
+: 1793873536:3;cd ~/code/shop
+: 1793873594:3;git status
+: 1793873792:3;git commit -m "fix tests"
+: 1793873870:3;kubectl get pods -n staging
+: 1793873895:2;git status
+: 1793873917:1;code .
+: 1793873937:0;git add -A
+: 1793887894:0;docker ps -a
+: 1793888028:2;kubectl logs -f deploy/api -n staging
+: 1793888258:2;ls -la
+: 1793888331:2;grep -rn TODO src | wc -l
+: 1793888424:3;git checkout -b feature/search
+: 1793888479:1;kubectl get pods -n staging
+: 1793888652:1;git pull --rebase
+: 1793888707:0;cd ..
+: 1793888910:0;ls -la
+: 1793888997:1;make lint
+: 1793889013:0;grep -rn TODO src | wc -l
+: 1793889130:1;git pull --rebase
+: 1793889304:3;docker compose logs -f api
+: 1793889430:0;ls -la
+: 1793889603:0;cd ~/code/shop
+: 1793889707:2;docker compose up -d
+: 1793889787:1;git status
+: 1793889825:0;ls -la
+: 1793889839:2;git pull --rebase
+: 1793889995:1;make test
+: 1793972580:1;cd ..
+: 1793972711:1;docker compose up -d
+: 1793972895:2;git status
+: 1793973105:3;vim src/app.py
+: 1793973291:1;ls -la
+: 1793973343:1;docker compose up -d
+: 1793973460:0;code .
+: 1793973561:0;npm install
+: 1793973768:1;git status
+: 1793973816:0;npm install
+: 1793974018:0;docker ps -a
+: 1793974080:0;terraform plan -out tf.plan
+: 1793974242:2;docker compose up -d
+: 1793974272:1;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1793974420:2;code .
+: 1793974456:1;vim src/app.py
+: 1793974657:2;python -m pytest -q
+: 1793974815:0;python -m pytest -q
+: 1793982178:1;grep -rn TODO src | wc -l
+: 1793982354:1;git status
+: 1793982525:3;cd ..
+: 1793982552:1;git status
+: 1793982673:0;git push origin main
+: 1793982735:2;code .
+: 1793982898:2;git add -A
+: 1793983015:1;cd ~/code/shop
+: 1793983136:1;make test
+: 1793983212:1;kubectl logs -f deploy/api -n staging
+: 1793983446:0;kubectl describe pod api-7d9 -n staging
+: 1793983520:2;git add -A
+: 1793983759:2;docker compose logs -f api
+: 1793983938:0;cd ~/code/shop
+: 1793984075:2;git add -A
+: 1793984304:3;kubectl describe pod api-7d9 -n staging
+: 1793984385:0;kubectl get pods -n staging
+: 1794065618:1;make test
+: 1794065648:0;git commit -m "fix tests"
+: 1794065690:1;git pull --rebase
+: 1794065840:2;ls -la
+: 1794065979:0;git status
+: 1794066157:3;git add -A
+: 1794066320:3;sudo apt update && sudo apt upgrade -y
+: 1794066509:2;make test
+: 1794066544:0;cd ..
+: 1794066582:0;make test
+: 1794066603:0;git commit -m "fix tests"
+: 1794066745:2;make test
+: 1794066943:3;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794067183:0;git pull --rebase
+: 1794067262:0;git status
+: 1794067321:2;cd ..
+: 1794067407:2;docker compose logs -f api
+: 1794067442:1;git pull --rebase
+: 1794067681:1;git log --oneline --graph -20
+: 1794238546:3;docker compose up -d
+: 1794238632:2;make test
+: 1794238728:3;git push origin main
+: 1794238870:2;sudo apt update && sudo apt upgrade -y
+: 1794238991:2;git commit -m "wip"
+: 1794239047:3;docker ps -a
+: 1794239284:2;docker compose up -d
+: 1794239345:3;cd ..
+: 1794239444:3;ls -la
+: 1794239583:0;npm run dev
+: 1794239755:1;make test
+: 1794239919:1;git status
+: 1794239953:3;git status
+: 1794240183:3;git status
+: 1794240299:2;git push origin main
+: 1794240396:1;git status
+: 1794240618:2;git status
+: 1794240852:1;kubectl describe pod api-7d9 -n staging
+: 1794240973:2;git pull --rebase
+: 1794241017:1;git status
+: 1794241050:1;git status
+: 1794241135:0;git status
+: 1794262857:2;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794262875:0;git checkout -b feature/search
+: 1794263013:2;docker ps -a
+: 1794263077:3;docker compose logs -f api
+: 1794263136:0;git commit -m "fix tests"
+: 1794263258:2;terraform plan -out tf.plan
+: 1794263388:1;git status
+: 1794263582:2;cd ..
+: 1794263674:1;git diff --staged
+: 1794263733:2;python -m pytest -q
+: 1794263760:1;git log --oneline --graph -20
+: 1794263860:1;git commit -m "fix tests"
+: 1794263996:2;git pull --rebase
+: 1794316907:2;kubectl logs -f deploy/api -n staging
+: 1794317049:0;git status
+: 1794317148:2;make test
+: 1794317311:1;git commit -m "wip"
+: 1794317331:2;kubectl get pods -n staging
+: 1794317338:1;docker ps -a
+: 1794317385:3;kubectl get pods -n staging
+: 1794317517:1;cd ~/code/shop
+: 1794317665:1;make lint
+: 1794317684:0;git push origin main
+: 1794317858:2;npm run dev
+: 1794322911:3;git status
+: 1794323010:0;git add -A
+: 1794323170:3;ssh deploy@staging.internal
+: 1794323281:0;docker compose down
+: 1794323325:3;ps aux | grep python | head
+: 1794323529:2;git push origin main
+: 1794323579:3;make lint
+: 1794323745:3;cd ~/code/shop
+: 1794323866:0;git commit -m "fix tests"
+: 1794323917:1;git add -A
+: 1794324091:3;git push origin main
+: 1794324168:1;git log --oneline --graph -20
+: 1794324352:1;git status
+: 1794324535:2;kubectl get pods -n staging
+: 1794324609:2;ls -la
+: 1794324677:1;git add -A
+: 1794324850:1;git status
+: 1794324899:1;git checkout -b feature/search
+: 1794324923:3;cd ~/code/shop
+: 1794324938:2;git status
+: 1794325110:1;npm install
+: 1794393007:1;ls -la
+: 1794393022:0;terraform plan -out tf.plan
+: 1794393096:1;make lint
+: 1794393167:2;git add -A
+: 1794393261:2;kubectl logs -f deploy/api -n staging
+: 1794393267:3;docker compose logs -f api
+: 1794393406:2;git status
+: 1794393592:2;kubectl get pods -n staging
+: 1794393736:3;kubectl get pods -n staging
+: 1794393783:3;python -m pytest -q
+: 1794393877:0;git pull --rebase
+: 1794394042:0;docker compose down
+: 1794394162:1;cd ~/code/shop
+: 1794394203:1;grep -rn TODO src | wc -l
+: 1794394383:0;kubectl get pods -n staging
+: 1794394415:0;git commit -m "wip"
+: 1794394605:2;git status
+: 1794394728:1;export API_TOKEN=sk-demo-not-real
+: 1794394812:0;git status
+: 1794394884:2;git status
+: 1794394982:1;git add -A
+: 1794395011:2;git commit -m "wip"
+: 1794395213:1;docker compose up -d
+: 1794395255:3;git status
+: 1794395356:1;kubectl get pods -n staging
+: 1794406423:0;kubectl get pods -n staging
+: 1794406553:1;git add -A
+: 1794406562:3;make test
+: 1794406623:2;make lint
+: 1794406663:2;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794406877:3;ls -la
+: 1794406928:2;grep -rn TODO src | wc -l
+: 1794407133:0;cd ~/code/shop
+: 1794407262:1;docker compose down
+: 1794407393:3;ls -la
+: 1794407536:2;kubectl describe pod api-7d9 -n staging
+: 1794407649:1;git pull --rebase
+: 1794407662:3;docker compose up -d
+: 1794407767:0;git status
+: 1794407982:3;python -m pytest -q
+: 1794408060:2;docker ps -a
+: 1794408140:0;git status
+: 1794408286:1;docker ps -a
+: 1794408398:2;git status
+: 1794408511:0;vim src/app.py
+: 1794408648:2;git status
+: 1794408868:3;terraform plan -out tf.plan
+: 1794408903:1;curl -s localhost:8080/health | jq .
+: 1794409022:1;git status
+: 1794474891:2;git commit -m "wip"
+: 1794474926:1;docker compose up -d
+: 1794475040:1;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794475150:3;git checkout -b feature/search
+: 1794475346:1;kubectl get pods -n staging
+: 1794475443:0;python -m pytest -q
+: 1794475548:3;git status
+: 1794475713:2;make test
+: 1794475896:2;git status
+: 1794476054:2;git push origin main
+: 1794476198:1;kubectl logs -f deploy/api -n staging
+: 1794476386:3;kubectl describe pod api-7d9 -n staging
+: 1794476562:1;git pull --rebase
+: 1794476737:2;kubectl get pods -n staging
+: 1794476925:0;docker compose logs -f api
+: 1794477052:1;git pull --rebase
+: 1794477059:0;grep -rn TODO src | wc -l
+: 1794477139:0;git add -A
+: 1794477247:2;git add -A
+: 1794477256:1;cd ..
+: 1794477323:1;make lint
+: 1794476966:2;git status
+: 1794477025:1;git status
+: 1794477243:2;git status
+: 1794477335:0;make lint
+: 1794477571:3;git diff --staged
+: 1794477672:1;git push origin main
+: 1794477744:0;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794477944:0;git pull --rebase
+: 1794477949:3;ls -la
+: 1794478039:3;git status
+: 1794478143:3;git status
+: 1794478358:1;docker compose down
+: 1794522555:0;ls -la
+: 1794522630:1;kubectl get pods -n staging
+: 1794522658:1;git commit -m "fix tests"
+: 1794522767:0;docker compose down
+: 1794522860:0;kubectl logs -f deploy/api -n staging
+: 1794523048:2;ls -la
+: 1794523054:3;git status
+: 1794523190:3;docker compose up -d
+: 1794523225:3;git commit -m "fix tests"
+: 1794523368:1;git checkout -b feature/search
+: 1794523499:3;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794523603:3;git commit -m "wip"
+: 1794523720:2;kubectl get pods -n staging
+: 1794523920:2;grep -rn TODO src | wc -l
+: 1794523990:1;git push origin main
+: 1794524060:2;ls -la
+: 1794524146:1;ls -la
+: 1794524207:3;git push origin main
+: 1794524342:2;git status
+: 1794524564:3;git commit -m "wip"
+: 1794524730:0;cd ~/code/shop
+: 1794524965:2;npm install
+: 1794583655:1;make test
+: 1794583733:1;grep -rn TODO src | wc -l
+: 1794583768:0;git push origin main
+: 1794583971:0;docker compose up -d
+: 1794584062:2;git commit -m "wip"
+: 1794584191:0;npm install
+: 1794584399:0;ssh deploy@staging.internal
+: 1794584635:3;make test
+: 1794584660:2;git diff --staged
+: 1794584823:2;git status
+: 1794584964:0;git commit -m "wip"
+: 1794585067:0;git push origin main
+: 1794585139:3;cd ~/code/shop
+: 1794585220:3;docker compose logs -f api
+: 1794607536:3;code .
+: 1794607761:1;python -m pytest -q
+: 1794607805:3;make test
+: 1794607997:0;npm install
+: 1794608119:1;docker compose up -d
+: 1794608238:1;docker compose up -d
+: 1794608422:0;git push origin main
+: 1794608532:3;cd ~/code/shop
+: 1794608685:1;make test
+: 1794608760:1;ls -la
+: 1794608905:0;git status
+: 1794608918:1;terraform plan -out tf.plan
+: 1794608984:0;docker compose logs -f api
+: 1794609162:1;git log --oneline --graph -20
+: 1794609378:0;git push origin main
+: 1794653279:3;cd ~/code/shop
+: 1794653351:0;git commit -m "wip"
+: 1794653368:0;git log --oneline --graph -20
+: 1794653438:2;git add -A
+: 1794653484:3;make lint
+: 1794653590:0;cd ~/code/shop
+: 1794653665:2;code .
+: 1794653675:0;git add -A
+: 1794653717:2;kubectl get pods -n staging
+: 1794653804:0;npm run dev
+: 1794653982:3;git log --oneline --graph -20
+: 1794654132:3;make test
+: 1794654325:2;cd ~/code/shop
+: 1794777562:1;docker compose logs -f api
+: 1794777786:2;git add -A
+: 1794778004:3;cd ..
+: 1794778129:2;python -m pytest -q
+: 1794778334:1;git status
+: 1794778383:0;git add -A
+: 1794778388:1;terraform plan -out tf.plan
+: 1794778400:3;git commit -m "fix tests"
+: 1794778442:2;python -m pytest -q
+: 1794778488:2;kubectl describe pod api-7d9 -n staging
+: 1794778582:0;git diff --staged
+: 1794778758:1;kubectl get pods -n staging
+: 1794778905:0;git status
+: 1794779042:1;git checkout -b feature/search
+: 1794779063:2;make lint
+: 1794779167:0;vim src/app.py
+: 1794827861:1;cd ..
+: 1794827994:3;git diff --staged
+: 1794828070:2;git add -A
+: 1794828176:2;history | awk '{print $2}' | sort | uniq -c | sort -rn | head
+: 1794828311:2;kubectl get pods -n staging
+: 1794828338:2;ssh deploy@staging.internal
+: 1794828539:0;code .
+: 1794828705:3;ls -la
+: 1794828860:1;git push origin main
+: 1794829058:2;docker ps -a
+: 1794829181:0;docker compose down
+: 1794841037:1;python -m pytest -q
+: 1794841071:3;git status
+: 1794841125:2;npm run dev
+: 1794841251:3;ls -la
+: 1794841387:3;git log --oneline --graph -20
+: 1794841417:2;git pull --rebase
+: 1794841512:0;git checkout -b feature/search
+: 1794841668:3;python -m pytest -q
+: 1794841846:2;sudo apt update && sudo apt upgrade -y
+: 1794842009:0;git push origin main
+: 1794838074:2;git diff --staged
+: 1794838089:2;git status
+: 1794838260:3;grep -rn TODO src | wc -l
+: 1794838488:0;kubectl get pods -n staging
+: 1794838551:3;python -m pytest -q
+: 1794838731:1;git commit -m "wip"
+: 1794838799:1;git pull --rebase
+: 1794838888:2;git status
+: 1794839015:2;sudo apt update && sudo apt upgrade -y
+: 1794839254:2;git add -A
+: 1794839438:1;git status
+: 1794839491:1;git add -A
+: 1794839514:2;make test
+: 1794839632:0;git status
+: 1794839700:0;git commit -m "wip"
+: 1794839816:0;git commit -m "wip"
+: 1794841679:1;make test
+: 1794841907:0;cd ~/code/shop
+: 1794842092:0;git diff --staged
+: 1794842217:2;git push origin main
+: 1794842380:2;docker compose logs -f api
+: 1794842464:0;git log --oneline --graph -20
+: 1794842534:0;git commit -m "wip"
+: 1794842674:0;kubectl logs -f deploy/api -n staging
+: 1794842784:3;git commit -m "wip"
+: 1794843003:3;git commit -m "fix tests"
+: 1794843047:1;docker compose logs -f api
+: 1794843209:2;code .
+: 1794843285:2;npm install
+: 1794843443:0;export API_TOKEN=sk-demo-not-real
+: 1794843482:3;git status
+: 1794843491:0;make lint
+: 1794843564:1;git status
+: 1794914481:3;vim src/app.py
+: 1794914597:1;git commit -m "wip"
+: 1794914646:1;git checkout -b feature/search
+: 1794914704:2;git status
+: 1794914881:1;git commit -m "fix tests"
+: 1794915037:3;docker compose up -d
+: 1794915059:2;docker compose up -d
+: 1794915225:2;python -m pytest -q
+: 1794915271:1;git push origin main
+: 1794915287:2;git status
+: 1794915439:2;git checkout -b feature/search
+: 1794915525:1;kubectl describe pod api-7d9 -n staging
+: 1794915764:2;docker compose down
+: 1794915946:0;git push origin main
+: 1794915958:0;cd ..
+: 1794916084:0;make test
+: 1794916177:3;cd ~/code/shop
+: 1794916242:1;tar -czf backup.tgz data/
+: 1794916297:2;git add -A
+: 1794916308:3;git add -A
+: 1794916518:1;git push origin main
+: 1794916556:1;npm run dev
+: 1794916616:1;kubectl describe pod api-7d9 -n staging
+: 1794916655:3;git pull --rebase
+: 1794921052:2;npm run dev
+: 1794921275:3;grep -rn TODO src | wc -l
+: 1794921312:1;code .
+: 1794921496:1;make test
+: 1794921670:2;git status
+: 1794921685:0;git commit -m "fix tests"
+: 1794921779:2;git commit -m "fix tests"
+: 1794921946:3;kubectl get pods -n staging
+: 1794922016:3;git log --oneline --graph -20
+: 1794922126:3;docker compose up -d
+: 1794922257:3;ls -la
+: 1794922381:1;npm run dev
+: 1794922427:0;git checkout -b feature/search
+: 1794922647:1;git commit -m "wip"
+: 1794922703:1;code .
+: 1794922808:3;cd ..
+: 1794922963:0;git diff --staged
+: 1794923176:2;git add -A
+: 1794923398:1;git status
+: 1794923538:0;python -m pytest -q
+: 1794934017:3;git add -A
+: 1794934162:0;kubectl get pods -n staging
+: 1794934390:2;git commit -m "fix tests"
+: 1794934513:2;git pull --rebase
+: 1794934592:3;terraform plan -out tf.plan
+: 1794934788:2;git status
+: 1794934864:0;vim src/app.py
+: 1794935044:0;cd ~/code/shop
+: 1794935103:2;git status
+: 1794935141:0;git add -A
+: 1794935286:3;git status
+: 1794935371:3;tar -czf backup.tgz data/
+: 1794935420:3;ls -la
+: 1794935546:0;git commit -m "wip"
+: 1794998174:1;kubectl logs -f deploy/api -n staging
+: 1794998264:1;git commit -m "wip"
+: 1794998333:2;terraform plan -out tf.plan
+: 1794998392:3;git commit -m "wip"
+: 1794998521:3;git commit -m "wip"
+: 1794998562:0;git status
+: 1794998659:3;cd ~/code/shop
+: 1794998890:3;git commit -m "fix tests"
+: 1794999119:3;ls -la
+: 1794999295:3;git status
+: 1794999495:0;git status
+: 1794999618:3;git push origin main
+: 1794999698:1;python -m pytest -q
+: 1794999750:2;make test
+: 1794999862:3;ls -la
+: 1795000052:2;npm run dev
+: 1795000246:1;tar -czf backup.tgz data/
+: 1795000322:3;git add -A
+: 1795000539:0;cd ..
+: 1795000620:2;git push origin main
+: 1795000837:3;make test
+: 1795000989:0;git add -A
+: 1795001010:0;npm install
+: 1795001055:0;git add -A
+: 1795001095:1;grep -rn TODO src | wc -l
+: 1795011472:3;docker compose up -d
+: 1795011608:0;npm install
+: 1795011633:3;export API_TOKEN=sk-demo-not-real
+: 1795011781:2;cd ~/code/shop
+: 1795011863:2;git push origin main
+: 1795011897:3;git diff --staged
+: 1795011973:1;ls -la
+: 1795012115:3;sudo apt update && sudo apt upgrade -y
+: 1795012177:3;git commit -m "wip"
+: 1795012314:1;git status
+: 1795012512:2;kubectl describe pod api-7d9 -n staging
+: 1795012632:3;docker compose down
+: 1795012843:2;make lint
+: 1795013017:3;code .
+: 1795013132:1;kubectl logs -f deploy/api -n staging
+: 1795013193:2;docker compose down
+: 1795036790:0;cd ..
+: 1795036970:2;docker compose logs -f api
+: 1795037106:2;code .
+: 1795037146:3;docker compose up -d
+: 1795037209:1;docker compose logs -f api
+: 1795037220:3;git diff --staged
+: 1795037404:2;kubectl get pods -n staging
+: 1795037635:0;git status
+: 1795037803:3;git pull --rebase
+: 1795037873:1;git status
+: 1795038003:2;python -m pytest -q
+: 1795038119:3;git pull --rebase
+: 1795038135:0;git push origin main
+: 1795038259:3;make test
+: 1795038291:1;kubectl get pods -n staging
+: 1795038479:1;git status
+: 1795038512:2;git push origin main
+: 1795038583:0;kubectl get pods -n staging
+: 1795038754:0;git status
+: 1795038945:1;python -m pytest -q
+: 1795039005:2;git commit -m "wip"
+: 1795039237:2;npm install
+: 1795096339:0;npm run dev
+: 1795096367:0;git add -A
+: 1795096545:2;docker ps -a
+: 1795096719:2;git diff --staged
+: 1795096843:3;ls -la
+: 1795096865:0;cd ..
+: 1795096877:2;cd ~/code/shop
+: 1795097086:0;kubectl get pods -n staging
+: 1795097231:2;git commit -m "wip"
+: 1795097321:3;curl -s localhost:8080/health | jq .
+: 1795097366:0;git add -A
+: 1795097538:3;docker compose up -d
+: 1795101501:0;git add -A
+: 1795101546:2;python -m pytest -q
+: 1795101595:0;sudo apt update && sudo apt upgrade -y
+: 1795101824:2;kubectl describe pod api-7d9 -n staging
+: 1795101862:2;ls -la
+: 1795101868:1;git push origin main
+: 1795101879:2;docker ps -a
+: 1795102114:0;grep -rn TODO src | wc -l
+: 1795102294:0;git pull --rebase
+: 1795102344:3;git add -A
+: 1795104969:3;cd ..
+: 1795105080:0;git commit -m "wip"
+: 1795105157:0;python -m pytest -q
+: 1795105313:3;git log --oneline --graph -20
+: 1795105376:1;docker ps -a
+: 1795105514:3;kubectl describe pod api-7d9 -n staging
+: 1795105635:1;git push origin main
+: 1795105727:1;export API_TOKEN=sk-demo-not-real
+: 1795105773:2;cd ~/code/shop
+: 1795105832:0;git commit -m "wip"
+: 1795106014:0;ls -la
+: 1795106163:1;git pull --rebase
+: 1795106316:2;docker compose logs -f api
+: 1795106337:3;cd ..
+: 1795106401:2;git commit -m "wip"
+: 1795106580:2;ls -la
+: 1795106677:1;git commit -m "wip"
+: 1795106821:2;kubectl get pods -n staging
+: 1795106887:1;kubectl get pods -n staging
+: 1795107087:3;git status
+: 1795171315:1;make test
+: 1795171428:1;make test
+: 1795171530:2;git add -A
+: 1795171590:3;kubectl get pods -n staging
+: 1795171760:2;git commit -m "wip"
+: 1795171906:2;git commit -m "fix tests"
+: 1795171935:2;git push origin main
+: 1795172086:0;git status
+: 1795172291:3;kubectl get pods -n staging
+: 1795172435:3;git diff --staged
+: 1795172450:2;kubectl get pods -n staging
+: 1795172552:3;tar -czf backup.tgz data/
+: 1795186467:0;git log --oneline --graph -20
+: 1795186676:0;docker compose up -d
+: 1795186706:3;git status
+: 1795186771:2;cd ~/code/shop
+: 1795186938:1;ps aux | grep python | head
+: 1795187151:3;ls -la
+: 1795187213:0;make test
+: 1795187326:0;make test
+: 1795187418:3;curl -s localhost:8080/health | jq .
+: 1795187645:0;cd ~/code/shop
+: 1795187776:2;make test
+: 1795187824:2;kubectl get pods -n staging
+: 1795185195:0;git commit -m "fix tests"
+: 1795185238:0;kubectl get pods -n staging
+: 1795185266:3;cd ~/code/shop
+: 1795185304:0;git push origin main
+: 1795185313:1;kubectl get pods -n staging
+: 1795185388:1;git log --oneline --graph -20
+: 1795185425:2;git add -A
+: 1795185634:0;cd ~/code/shop
+: 1795185663:2;python -m pytest -q
+: 1795185859:3;git status
+: 1795186009:2;kubectl logs -f deploy/api -n staging
+: 1795186160:0;git add -A
+: 1795186317:3;git push origin main
+: 1795186536:0;terraform plan -out tf.plan
+: 1795186667:1;npm run dev
+: 1795279062:3;cd ~/code/shop
+: 1795279262:2;git push origin main
+: 1795279347:1;git add -A
+: 1795279421:2;git status
+: 1795279436:2;grep -rn TODO src | wc -l
+: 1795279522:3;git status
+: 1795279718:1;ps aux | grep python | head
+: 1795279764:2;cd ~/code/shop
+: 1795279777:2;grep -rn TODO src | wc -l
+: 1795279971:3;git status
+: 1795280121:0;python -m pytest -q
+: 1795280254:3;git push origin main
+: 1795280451:1;git status
+: 1795280658:2;npm install
