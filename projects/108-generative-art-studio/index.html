@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generative Art Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- p5.js, pinned version, used in instance mode by src/studio.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+  <main class="studio">
+    <aside class="panel">
+      <h1>Generative Art Studio</h1>
+      <p class="hint">Every piece is a pure function of its <em>seed</em> and parameters — share the link and it renders identically anywhere.</p>
+
+      <label for="generator">Sketch</label>
+      <select id="generator"></select>
+      <p id="description" class="hint"></p>
+
+      <label for="seed">Seed</label>
+      <div class="row">
+        <input id="seed" type="text" spellcheck="false" autocomplete="off">
+        <button id="randomize" title="New random seed (Space)">↻</button>
+      </div>
+
+      <label for="palette">Palette</label>
+      <select id="palette"></select>
+
+      <fieldset id="params"></fieldset>
+
+      <div class="actions">
+        <button id="save-png" title="Save PNG (S)">Save PNG</button>
+        <button id="save-svg">Export SVG</button>
+        <button id="copy-link">Copy link</button>
+      </div>
+      <p class="hint keys"><kbd>Space</kbd> new seed · <kbd>S</kbd> save PNG</p>
+    </aside>
+
+    <section class="stage">
+      <div id="canvas-holder"></div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script type="module" src="src/studio.js"></script>
+</body>
+</html>

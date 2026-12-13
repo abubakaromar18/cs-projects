@@ -116,3 +116,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 105 | [Markov Chain Text Generator](projects/105-markov-chain-text-generator/) | Python | Starter |
 | 106 | [Shell History Analyzer](projects/106-shell-history-analyzer/) | Python | Starter |
 | 107 | [Text RPG](projects/107-text-rpg/) | C# | Starter |
+| 108 | [Generative Art Studio](projects/108-generative-art-studio/) | p5.js | Starter |

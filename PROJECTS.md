@@ -113,7 +113,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation → [folder](projects/105-markov-chain-text-generator/)
 - [x] 106 | Shell History Analyzer | Python | Starter | CLI Tools | Top commands, time patterns, suggested aliases → [folder](projects/106-shell-history-analyzer/)
 - [x] 107 | Text RPG | C# | Starter | Games | Stats, inventory, save/load → [folder](projects/107-text-rpg/)
-- [ ] 108 | Generative Art Studio | p5.js | Starter | Graphics & Simulation | Seeded generative sketches
+- [x] 108 | Generative Art Studio | p5.js | Starter | Graphics & Simulation | Seeded generative sketches → [folder](projects/108-generative-art-studio/)
 - [ ] 109 | Number Theory Explorer | Python (Jupyter) | Starter | Math & Scientific Computing | Interactive notebooks
 - [ ] 110 | Static Code Line Counter | Go | Starter | CLI Tools | cloc-style counts by language
 - [ ] 111 | Memory Match | Dart (Flutter) | Starter | Games | Card flip game with timer
