@@ -112,7 +112,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 104 | COBOL Payroll | COBOL | Starter | Functional & Polyglot | Classic batch payroll report → [folder](projects/104-cobol-payroll/)
 - [x] 105 | Markov Chain Text Generator | Python | Starter | Math & Scientific Computing | N-gram text generation → [folder](projects/105-markov-chain-text-generator/)
 - [x] 106 | Shell History Analyzer | Python | Starter | CLI Tools | Top commands, time patterns, suggested aliases → [folder](projects/106-shell-history-analyzer/)
-- [ ] 107 | Text RPG | C# | Starter | Games | Stats, inventory, save/load
+- [x] 107 | Text RPG | C# | Starter | Games | Stats, inventory, save/load → [folder](projects/107-text-rpg/)
 - [ ] 108 | Generative Art Studio | p5.js | Starter | Graphics & Simulation | Seeded generative sketches
 - [ ] 109 | Number Theory Explorer | Python (Jupyter) | Starter | Math & Scientific Computing | Interactive notebooks
 - [ ] 110 | Static Code Line Counter | Go | Starter | CLI Tools | cloc-style counts by language

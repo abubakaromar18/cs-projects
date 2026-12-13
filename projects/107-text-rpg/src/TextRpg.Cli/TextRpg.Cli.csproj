@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>textrpg</AssemblyName>
+    <RootNamespace>TextRpg.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TextRpg.Core\TextRpg.Core.csproj" />
+  </ItemGroup>
+</Project>

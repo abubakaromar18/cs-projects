@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    A dependency-free test runner: a console app that discovers [Test] methods
+    by reflection. No NuGet packages are needed, so `dotnet run` works offline.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TextRpg.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\TextRpg.Core\TextRpg.Core.csproj" />
+  </ItemGroup>
+</Project>
