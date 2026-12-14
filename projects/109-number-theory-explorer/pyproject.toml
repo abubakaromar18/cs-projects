@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "number-theory-explorer"
+version = "0.1.0"
+description = "Interactive Jupyter notebooks exploring primes, modular arithmetic and Diophantine equations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []   # the ntx library itself is pure standard library
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipywidgets>=8", "matplotlib>=3.7"]
+dev = ["pytest>=7", "matplotlib>=3.7", "ipykernel", "nbformat", "nbclient"]
+
+[project.scripts]
+ntx = "ntx.__main__:main"
+
+[tool.setuptools]
+packages = ["ntx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: executes the notebooks (deselect with -m 'not slow')"]
