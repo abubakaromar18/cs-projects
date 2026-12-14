@@ -118,3 +118,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 107 | [Text RPG](projects/107-text-rpg/) | C# | Starter |
 | 108 | [Generative Art Studio](projects/108-generative-art-studio/) | p5.js | Starter |
 | 109 | [Number Theory Explorer](projects/109-number-theory-explorer/) | Python (Jupyter) | Starter |
+| 110 | [Static Code Line Counter](projects/110-static-code-line-counter/) | Go | Starter |

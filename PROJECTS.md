@@ -115,7 +115,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 107 | Text RPG | C# | Starter | Games | Stats, inventory, save/load → [folder](projects/107-text-rpg/)
 - [x] 108 | Generative Art Studio | p5.js | Starter | Graphics & Simulation | Seeded generative sketches → [folder](projects/108-generative-art-studio/)
 - [x] 109 | Number Theory Explorer | Python (Jupyter) | Starter | Math & Scientific Computing | Interactive notebooks → [folder](projects/109-number-theory-explorer/)
-- [ ] 110 | Static Code Line Counter | Go | Starter | CLI Tools | cloc-style counts by language
+- [x] 110 | Static Code Line Counter | Go | Starter | CLI Tools | cloc-style counts by language → [folder](projects/110-static-code-line-counter/)
 - [ ] 111 | Memory Match | Dart (Flutter) | Starter | Games | Card flip game with timer
 - [ ] 112 | Bulk Image Resizer | Python (Pillow) | Starter | CLI Tools | Batch resize/convert images with presets
 - [ ] 113 | Kanban Board | React + TypeScript | Intermediate | Web Frontend | Drag-and-drop columns persisted to localStorage
