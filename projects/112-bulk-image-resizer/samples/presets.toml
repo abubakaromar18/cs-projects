@@ -1,0 +1,16 @@
+# Custom presets: pass with --config samples/presets.toml
+# Every key except "size" is optional. A preset here overrides a built-in of the same name.
+
+[presets.polaroid]
+size = "640x640"
+mode = "pad"
+background = "#fdfaf3"
+format = "jpeg"
+quality = 88
+description = "Square print on a warm white border"
+
+[presets.forum]
+size = "1280"
+format = "jpeg"
+max_kb = 150
+description = "Longest edge 1280, squeezed under 150 KB"

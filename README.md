@@ -120,3 +120,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 109 | [Number Theory Explorer](projects/109-number-theory-explorer/) | Python (Jupyter) | Starter |
 | 110 | [Static Code Line Counter](projects/110-static-code-line-counter/) | Go | Starter |
 | 111 | [Memory Match](projects/111-memory-match/) | Dart (Flutter) | Starter |
+| 112 | [Bulk Image Resizer](projects/112-bulk-image-resizer/) | Python (Pillow) | Starter |

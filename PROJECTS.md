@@ -117,7 +117,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 109 | Number Theory Explorer | Python (Jupyter) | Starter | Math & Scientific Computing | Interactive notebooks → [folder](projects/109-number-theory-explorer/)
 - [x] 110 | Static Code Line Counter | Go | Starter | CLI Tools | cloc-style counts by language → [folder](projects/110-static-code-line-counter/)
 - [x] 111 | Memory Match | Dart (Flutter) | Starter | Games | Card flip game with timer → [folder](projects/111-memory-match/)
-- [ ] 112 | Bulk Image Resizer | Python (Pillow) | Starter | CLI Tools | Batch resize/convert images with presets
+- [x] 112 | Bulk Image Resizer | Python (Pillow) | Starter | CLI Tools | Batch resize/convert images with presets → [folder](projects/112-bulk-image-resizer/)
 - [ ] 113 | Kanban Board | React + TypeScript | Intermediate | Web Frontend | Drag-and-drop columns persisted to localStorage
 - [ ] 114 | Blog API | Java (Spring Boot) | Intermediate | Backend & APIs | Posts, comments, JWT auth, pagination
 - [ ] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines
