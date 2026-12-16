@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:blog-test;DB_CLOSE_DELAY=-1
+blog:
+  jwt-secret: test-only-secret-that-is-32-bytes-long
+  password-iterations: 1000   # fast; production uses 600000

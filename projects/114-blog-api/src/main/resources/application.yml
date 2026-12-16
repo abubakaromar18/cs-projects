@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: blog-api
+  datasource:
+    url: ${BLOG_DB_URL:jdbc:h2:file:./data/blog}
+    username: ${BLOG_DB_USER:sa}
+    password: ${BLOG_DB_PASSWORD:}
+  sql:
+    init:
+      mode: always          # schema.sql is idempotent, so it can run on every start
+  mvc:
+    problemdetails:
+      enabled: true         # framework errors (404, 405, 415...) also use problem+json
+
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+
+blog:
+  # At least 32 bytes. Left empty, a random key is generated at each start (see AppConfig).
+  jwt-secret: ${BLOG_JWT_SECRET:}
+  issuer: blog-api
+  access-token-ttl: 15m
+  refresh-token-ttl: 14d
+  password-iterations: 600000
+  # Set both to create an administrator at start-up.
+  admin-username: ${BLOG_ADMIN_USERNAME:}
+  admin-password: ${BLOG_ADMIN_PASSWORD:}
