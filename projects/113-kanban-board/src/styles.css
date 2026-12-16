@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f1f3f7, #14171c);
+  --surface: light-dark(#e4e8ef, #1e232b);
+  --card: light-dark(#ffffff, #2a313b);
+  --text: light-dark(#1c2330, #e8ebf0);
+  --muted: light-dark(#566074, #a5aebd);
+  --line: light-dark(#c9d0dc, #3b4452);
+  --accent: light-dark(#3b5bdb, #91a7ff);
+  --on-accent: light-dark(#ffffff, #14171c);
+  --danger: light-dark(#b42318, #ff9a8f);
+  --warn: light-dark(#8a5300, #ffc96b);
+  --ok: light-dark(#2b6a3f, #8fd6a4);
+  font: 15px/1.45 system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, p, ol { margin: 0; padding: 0; }
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+button { cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: 0.45; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+button.danger { color: var(--danger); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.spacer { flex: 1; }
+.row { display: flex; gap: 8px; }
+
+.app { height: 100dvh; display: flex; flex-direction: column; }
+.is-dragging { cursor: grabbing; user-select: none; }
+
+/* Toolbar */
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 12px 16px; }
+.toolbar h1 { font-size: 1.15rem; margin-right: 8px; }
+.toolbar input[type='search'] { width: min(240px, 100%); }
+.import-error { flex-basis: 100%; color: var(--danger); }
+.warning {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 16px 12px;
+  padding: 8px 12px;
+  border: 1px solid var(--warn);
+  border-radius: 8px;
+  color: var(--warn);
+}
+
+/* Board */
+.board {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 4px 16px 16px;
+  overflow-x: auto;
+}
+.column {
+  flex: 0 0 300px;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+.column.over-limit { border-color: var(--warn); }
+.column.over-limit .count { color: var(--warn); font-weight: 700; }
+.column-header { display: flex; align-items: center; gap: 6px; padding: 8px; cursor: grab; }
+.column-header h2 { flex: 1; min-width: 0; font-size: 1rem; }
+.editable {
+  width: 100%;
+  padding: 3px 6px;
+  text-align: left;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+button.editable { background: none; border-color: transparent; cursor: text; }
+.count { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.limit { display: flex; align-items: center; gap: 4px; color: var(--muted); font-size: 0.8rem; }
+.limit input { width: 46px; padding: 2px 4px; }
+.icon { background: none; border-color: transparent; padding: 2px 8px; color: var(--muted); }
+
+.card-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 56px;
+  padding: 4px 8px;
+  overflow-y: auto;
+  list-style: none;
+}
+.empty { padding: 12px; text-align: center; color: var(--muted); }
+.add-card { margin: 4px 8px 8px; background: none; border-color: transparent; text-align: left; color: var(--muted); }
+
+.card {
+  display: flex;
+  gap: 4px;
+  padding: 10px 10px 10px 4px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: grab;
+  user-select: none;
+}
+.card:hover { border-color: var(--accent); }
+.card-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; overflow-wrap: anywhere; }
+.card-title { font-weight: 550; }
+.card-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.87rem;
+  white-space: pre-line;
+}
+.card-meta { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 0.78rem; }
+.label { padding: 1px 7px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); }
+.priority { font-weight: 600; }
+.priority-high { color: var(--danger); }
+.priority-medium { color: var(--warn); }
+.priority-low { color: var(--ok); }
+
+/* `touch-action: none` hands touches on the grip to the app instead of the scroller. */
+.grip { padding: 0 5px; color: var(--muted); cursor: grab; touch-action: none; user-select: none; border-radius: 4px; }
+
+/* Drag states */
+.is-placeholder { opacity: 0.35; border-style: dashed; border-color: var(--accent); }
+.is-lifted { outline: 3px solid var(--accent); outline-offset: 1px; }
+.overlay { position: fixed; inset: 0 auto auto 0; z-index: 10; pointer-events: none; }
+.overlay .card { height: 100%; box-shadow: 0 10px 28px rgb(0 0 0 / 0.28); border-color: var(--accent); rotate: 1.5deg; }
+.column-ghost { height: 100%; padding: 12px 16px; font-weight: 600; border-color: var(--accent); opacity: 0.9; }
+
+.add-column { flex: 0 0 240px; }
+.add-column-button { width: 100%; border-style: dashed; background: none; color: var(--muted); padding: 10px; }
+.add-column form { display: grid; gap: 8px; }
+
+/* Dialog */
+.card-dialog {
+  width: min(460px, calc(100vw - 32px));
+  padding: 20px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.card-dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+.card-dialog form { display: grid; gap: 12px; }
+.card-dialog label { flex: 1; min-width: 0; display: grid; gap: 4px; font-size: 0.87rem; color: var(--muted); }
+.card-dialog :is(input, select, textarea) { width: 100%; color: var(--text); font-size: 15px; }
+.card-dialog textarea { resize: vertical; }
+.actions { margin-top: 4px; }
+
+@media (max-width: 520px) {
+  .column { flex-basis: min(300px, 84vw); }
+}

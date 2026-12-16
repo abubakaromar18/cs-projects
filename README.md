@@ -121,3 +121,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 110 | [Static Code Line Counter](projects/110-static-code-line-counter/) | Go | Starter |
 | 111 | [Memory Match](projects/111-memory-match/) | Dart (Flutter) | Starter |
 | 112 | [Bulk Image Resizer](projects/112-bulk-image-resizer/) | Python (Pillow) | Starter |
+| 113 | [Kanban Board](projects/113-kanban-board/) | React + TypeScript | Intermediate |
