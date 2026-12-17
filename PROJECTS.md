@@ -120,7 +120,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 112 | Bulk Image Resizer | Python (Pillow) | Starter | CLI Tools | Batch resize/convert images with presets → [folder](projects/112-bulk-image-resizer/)
 - [x] 113 | Kanban Board | React + TypeScript | Intermediate | Web Frontend | Drag-and-drop columns persisted to localStorage → [folder](projects/113-kanban-board/)
 - [x] 114 | Blog API | Java (Spring Boot) | Intermediate | Backend & APIs | Posts, comments, JWT auth, pagination → [folder](projects/114-blog-api/)
-- [ ] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines
+- [x] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines → [folder](projects/115-grep-clone/)
 - [ ] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid
 - [ ] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins
 - [ ] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types

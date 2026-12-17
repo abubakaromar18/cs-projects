@@ -1,0 +1,21 @@
+[package]
+name = "grepr"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "A dependency-free grep clone with its own linear-time regex engine"
+license = "MIT"
+
+[lib]
+name = "grepr"
+path = "src/lib.rs"
+
+[[bin]]
+name = "grepr"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

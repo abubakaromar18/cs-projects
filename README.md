@@ -123,3 +123,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 112 | [Bulk Image Resizer](projects/112-bulk-image-resizer/) | Python (Pillow) | Starter |
 | 113 | [Kanban Board](projects/113-kanban-board/) | React + TypeScript | Intermediate |
 | 114 | [Blog API](projects/114-blog-api/) | Java (Spring Boot) | Intermediate |
+| 115 | [grep Clone](projects/115-grep-clone/) | Rust | Intermediate |
