@@ -1,0 +1,26 @@
+{
+  "name": "pathfinding-visualizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive grid that shows how BFS, Dijkstra and A* search, with a scrubbable timeline.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "vite build && node --test e2e/app.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

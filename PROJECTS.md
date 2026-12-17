@@ -121,7 +121,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 113 | Kanban Board | React + TypeScript | Intermediate | Web Frontend | Drag-and-drop columns persisted to localStorage → [folder](projects/113-kanban-board/)
 - [x] 114 | Blog API | Java (Spring Boot) | Intermediate | Backend & APIs | Posts, comments, JWT auth, pagination → [folder](projects/114-blog-api/)
 - [x] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines → [folder](projects/115-grep-clone/)
-- [ ] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid
+- [x] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid → [folder](projects/116-pathfinding-visualizer/)
 - [ ] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins
 - [ ] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types
 - [ ] 119 | Key-Value Store | Go | Intermediate | Databases & Storage | Persistent KV with write-ahead log

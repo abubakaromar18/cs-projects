@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Draw a map and watch BFS, Dijkstra and A* search it, step by step." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Pathfinding Visualizer</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Pathfinding Visualizer</h1>
+        <p>Paint terrain, drag the two ends, and compare how each algorithm searches the same map.</p>
+      </header>
+
+      <div class="bar">
+        <fieldset id="tools">
+          <legend>Paint</legend>
+          <label><input type="radio" name="tool" value="3" checked /><span><i class="swatch wall"></i>Wall</span></label>
+          <label><input type="radio" name="tool" value="1" /><span><i class="swatch mud"></i>Mud ×4</span></label>
+          <label><input type="radio" name="tool" value="2" /><span><i class="swatch water"></i>Water ×10</span></label>
+          <label><input type="radio" name="tool" value="0" /><span><i class="swatch open"></i>Erase</span></label>
+        </fieldset>
+        <fieldset id="maps">
+          <legend>New map</legend>
+          <button type="button" data-map="demo">Lake</button>
+          <button type="button" data-map="maze">Maze</button>
+          <button type="button" data-map="scattered">Scattered walls</button>
+          <button type="button" data-map="terrain">Terrain</button>
+          <button type="button" data-map="empty">Empty</button>
+          <select id="size" aria-label="Map size">
+            <option value="25x15">25 × 15</option>
+            <option value="41x21" selected>41 × 21</option>
+            <option value="61x31">61 × 31</option>
+          </select>
+        </fieldset>
+        <div class="actions">
+          <button type="button" id="undo" disabled>Undo</button>
+          <button type="button" id="share">Copy link</button>
+        </div>
+      </div>
+
+      <canvas id="grid" tabindex="0" role="application" aria-label="Map grid" aria-describedby="keys"></canvas>
+
+      <div class="bar playback">
+        <button type="button" id="play" class="primary">Play</button>
+        <button type="button" id="back" aria-label="One step back">‹</button>
+        <button type="button" id="forward" aria-label="One step forward">›</button>
+        <input type="range" id="timeline" min="0" value="0" aria-label="Search progress" />
+        <output id="progress"></output>
+        <select id="speed" aria-label="Speed">
+          <option value="12">Slow</option>
+          <option value="90" selected>Normal</option>
+          <option value="500">Fast</option>
+        </select>
+      </div>
+
+      <p id="inspect"></p>
+
+      <div class="columns">
+        <section>
+          <table>
+            <caption>Results on this map</caption>
+            <thead>
+              <tr><th scope="col">Algorithm</th><th scope="col">Cells expanded</th><th scope="col">Moves</th><th scope="col">Path cost</th></tr>
+            </thead>
+            <tbody id="results"></tbody>
+          </table>
+          <p id="note"></p>
+        </section>
+        <section>
+          <h2>Settings</h2>
+          <label class="setting"><input type="checkbox" id="diagonal" /> Allow diagonal moves</label>
+          <label class="setting">A* heuristic
+            <select id="heuristic">
+              <option value="manhattan">Manhattan</option>
+              <option value="octile">Octile</option>
+              <option value="euclidean">Euclidean</option>
+            </select>
+          </label>
+          <h2>Key</h2>
+          <ul class="key">
+            <li><i class="swatch frontier"></i>Frontier: found, not yet expanded</li>
+            <li><i class="swatch closed"></i>Expanded</li>
+            <li><i class="swatch path"></i>Path</li>
+          </ul>
+        </section>
+      </div>
+
+      <p id="keys">
+        Keyboard, with the map focused: arrow keys move the cursor, <kbd>Space</kbd> paints, <kbd>S</kbd> and
+        <kbd>G</kbd> place the start and goal. <kbd>P</kbd> plays or pauses, <kbd>,</kbd> and <kbd>.</kbd> step.
+      </p>
+      <p id="announce" class="visually-hidden" role="status"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
