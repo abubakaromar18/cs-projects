@@ -122,7 +122,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 114 | Blog API | Java (Spring Boot) | Intermediate | Backend & APIs | Posts, comments, JWT auth, pagination → [folder](projects/114-blog-api/)
 - [x] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines → [folder](projects/115-grep-clone/)
 - [x] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid → [folder](projects/116-pathfinding-visualizer/)
-- [ ] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins
+- [x] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins → [folder](projects/117-unix-shell/)
 - [ ] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types
 - [ ] 119 | Key-Value Store | Go | Intermediate | Databases & Storage | Persistent KV with write-ahead log
 - [ ] 120 | Lisp Interpreter | Python | Intermediate | Compilers & Interpreters | Scheme subset with closures and tail calls

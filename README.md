@@ -125,3 +125,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 114 | [Blog API](projects/114-blog-api/) | Java (Spring Boot) | Intermediate |
 | 115 | [grep Clone](projects/115-grep-clone/) | Rust | Intermediate |
 | 116 | [Pathfinding Visualizer](projects/116-pathfinding-visualizer/) | TypeScript | Intermediate |
+| 117 | [Unix Shell](projects/117-unix-shell/) | C | Intermediate |
