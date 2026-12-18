@@ -1,0 +1,4 @@
+tinyhttpd
+build/
+*.o
+__pycache__/

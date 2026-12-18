@@ -126,3 +126,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 115 | [grep Clone](projects/115-grep-clone/) | Rust | Intermediate |
 | 116 | [Pathfinding Visualizer](projects/116-pathfinding-visualizer/) | TypeScript | Intermediate |
 | 117 | [Unix Shell](projects/117-unix-shell/) | C | Intermediate |
+| 118 | [HTTP Server From Scratch](projects/118-http-server-from-scratch/) | C | Intermediate |

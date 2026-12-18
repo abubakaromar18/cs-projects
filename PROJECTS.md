@@ -123,7 +123,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 115 | grep Clone | Rust | Intermediate | CLI Tools | Regex search with colors, recursion, context lines → [folder](projects/115-grep-clone/)
 - [x] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid → [folder](projects/116-pathfinding-visualizer/)
 - [x] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins → [folder](projects/117-unix-shell/)
-- [ ] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types
+- [x] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types → [folder](projects/118-http-server-from-scratch/)
 - [ ] 119 | Key-Value Store | Go | Intermediate | Databases & Storage | Persistent KV with write-ahead log
 - [ ] 120 | Lisp Interpreter | Python | Intermediate | Compilers & Interpreters | Scheme subset with closures and tail calls
 - [ ] 121 | Tetris | C++ (SFML) | Intermediate | Games | SRS rotation, levels, ghost piece
