@@ -128,3 +128,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 117 | [Unix Shell](projects/117-unix-shell/) | C | Intermediate |
 | 118 | [HTTP Server From Scratch](projects/118-http-server-from-scratch/) | C | Intermediate |
 | 119 | [Key-Value Store](projects/119-key-value-store/) | Go | Intermediate |
+| 120 | [Lisp Interpreter](projects/120-lisp-interpreter/) | Python | Intermediate |

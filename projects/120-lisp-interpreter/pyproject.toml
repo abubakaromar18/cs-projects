@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schemy"
+version = "1.0.0"
+description = "A Scheme subset interpreter with closures, proper tail calls, macros and escape continuations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+schemy = "schemy.__main__:main"
+
+[tool.setuptools]
+packages = ["schemy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
