@@ -124,7 +124,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 116 | Pathfinding Visualizer | TypeScript | Intermediate | Data Structures & Algorithms | BFS, Dijkstra, A* on interactive grid → [folder](projects/116-pathfinding-visualizer/)
 - [x] 117 | Unix Shell | C | Intermediate | Systems & Operating Systems | Pipes, redirection, job control, builtins → [folder](projects/117-unix-shell/)
 - [x] 118 | HTTP Server From Scratch | C | Intermediate | Networking | Static files, keep-alive, MIME types → [folder](projects/118-http-server-from-scratch/)
-- [ ] 119 | Key-Value Store | Go | Intermediate | Databases & Storage | Persistent KV with write-ahead log
+- [x] 119 | Key-Value Store | Go | Intermediate | Databases & Storage | Persistent KV with write-ahead log → [folder](projects/119-key-value-store/)
 - [ ] 120 | Lisp Interpreter | Python | Intermediate | Compilers & Interpreters | Scheme subset with closures and tail calls
 - [ ] 121 | Tetris | C++ (SFML) | Intermediate | Games | SRS rotation, levels, ghost piece
 - [ ] 122 | File Integrity Monitor | Rust | Intermediate | Security | Baseline hashes and change alerts
