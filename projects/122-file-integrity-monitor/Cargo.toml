@@ -1,0 +1,21 @@
+[package]
+name = "fim"
+version = "0.1.0"
+edition = "2021"
+description = "File integrity monitor: sealed SHA-256 baselines and change alerts"
+license = "MIT"
+
+[lib]
+name = "fim"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fim"
+path = "src/main.rs"
+
+# Intentionally no dependencies: SHA-256, HMAC, globbing and JSON output are
+# implemented in-tree so every security-relevant line is reviewable.
+[dependencies]
+
+[profile.release]
+opt-level = 3
