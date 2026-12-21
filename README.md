@@ -131,3 +131,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 120 | [Lisp Interpreter](projects/120-lisp-interpreter/) | Python | Intermediate |
 | 121 | [Tetris](projects/121-tetris/) | C++ (SFML) | Intermediate |
 | 122 | [File Integrity Monitor](projects/122-file-integrity-monitor/) | Rust | Intermediate |
+| 123 | [Neural Network From Scratch](projects/123-neural-network-from-scratch/) | Python (NumPy) | Intermediate |

@@ -128,7 +128,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 120 | Lisp Interpreter | Python | Intermediate | Compilers & Interpreters | Scheme subset with closures and tail calls → [folder](projects/120-lisp-interpreter/)
 - [x] 121 | Tetris | C++ (SFML) | Intermediate | Games | SRS rotation, levels, ghost piece → [folder](projects/121-tetris/)
 - [x] 122 | File Integrity Monitor | Rust | Intermediate | Security | Baseline hashes and change alerts → [folder](projects/122-file-integrity-monitor/)
-- [ ] 123 | Neural Network From Scratch | Python (NumPy) | Intermediate | Machine Learning & AI | MLP with backprop on MNIST
+- [x] 123 | Neural Network From Scratch | Python (NumPy) | Intermediate | Machine Learning & AI | MLP with backprop on MNIST → [folder](projects/123-neural-network-from-scratch/)
 - [ ] 124 | ETL Pipeline | Python (Airflow-style) | Intermediate | Data Engineering & Analysis | Extract, transform, load with DAGs
 - [ ] 125 | Expense Tracker (Android) | Kotlin (Jetpack Compose) | Intermediate | Mobile & Desktop Apps | Categories, charts, Room DB
 - [ ] 126 | Infrastructure as Code | Terraform | Intermediate | DevOps & Cloud | VPC, compute, database modules
