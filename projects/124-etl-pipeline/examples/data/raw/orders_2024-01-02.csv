@@ -1,0 +1,8 @@
+order_id,customer_id,product,quantity,unit_price,order_date
+O1006,C001,Webcam,1,69.00,2024-01-02
+O1007,C006,Monitor,1,249.50,2024-01-02
+O1008,C003,Keyboard,1,89.99,2024-01-02
+O1008,C003,Keyboard,2,89.99,2024-01-02
+O1009,C002,Headset,one,59.99,2024-01-02
+O1010,,Mouse,1,19.99,2024-01-02
+O1011,C005,Desk Lamp,2,"$1,024.00",2024-01-02

@@ -1,0 +1,7 @@
+customer_id,name,region,signup_date
+C001,Ada Lovelace,EU,2023-03-14
+C002,Alan Turing,EU,2023/05/02
+C003,Grace Hopper,NA,06/21/2023
+C004,Edsger Dijkstra,EU,2023-08-30
+C005,Barbara Liskov,NA,2023-11-11
+C006,Donald Knuth,NA,2024-01-01

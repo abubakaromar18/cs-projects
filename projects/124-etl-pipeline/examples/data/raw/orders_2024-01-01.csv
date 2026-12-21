@@ -1,0 +1,6 @@
+order_id, customer_id, product, quantity, unit_price, order_date
+O1001,C001,Keyboard,1,$89.99,2024-01-01
+O1002,C003,Monitor,2,"$249.50",2024-01-01
+O1003,C002,Mouse,3,19.99,2024-01-01
+O1004,C005,Laptop Stand,1,45.00,2024-01-01
+O1005,C004,USB-C Hub,2,34.95,2024-01-01

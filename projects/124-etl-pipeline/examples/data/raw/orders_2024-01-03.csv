@@ -1,0 +1,5 @@
+order_id,customer_id,product,quantity,unit_price,order_date
+O1012,C004,Monitor,1,249.50,2024-01-03
+O1013,C001,Mouse,-2,19.99,2024-01-03
+O1014,C999,Keyboard,1,89.99,2024-01-03
+O1015,C002,USB-C Hub,1,34.95,2024-01-03
