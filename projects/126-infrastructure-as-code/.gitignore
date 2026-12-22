@@ -1,0 +1,15 @@
+# Local provider cache and state - never commit state, it can contain secrets.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Lock files are generated per-toolchain here; commit them in a real repo.
+.terraform.lock.hcl
