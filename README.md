@@ -133,3 +133,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 122 | [File Integrity Monitor](projects/122-file-integrity-monitor/) | Rust | Intermediate |
 | 123 | [Neural Network From Scratch](projects/123-neural-network-from-scratch/) | Python (NumPy) | Intermediate |
 | 124 | [ETL Pipeline](projects/124-etl-pipeline/) | Python (Airflow-style) | Intermediate |
+| 125 | [Expense Tracker (Android)](projects/125-expense-tracker-android/) | Kotlin (Jetpack Compose) | Intermediate |
