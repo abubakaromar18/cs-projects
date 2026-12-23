@@ -133,7 +133,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 125 | Expense Tracker (Android) | Kotlin (Jetpack Compose) | Intermediate | Mobile & Desktop Apps | Categories, charts, Room DB → [folder](projects/125-expense-tracker-android/)
 - [x] 126 | Infrastructure as Code | Terraform | Intermediate | DevOps & Cloud | VPC, compute, database modules → [folder](projects/126-infrastructure-as-code/)
 - [x] 127 | Consistent Hashing Ring | Python | Intermediate | Distributed Systems | Virtual nodes and rebalancing demo → [folder](projects/127-consistent-hashing-ring/)
-- [ ] 128 | Fractal Explorer | Rust | Intermediate | Graphics & Simulation | Mandelbrot zoom with multithreading
+- [x] 128 | Fractal Explorer | Rust | Intermediate | Graphics & Simulation | Mandelbrot zoom with multithreading → [folder](projects/128-fractal-explorer/)
 - [ ] 129 | Parser Combinators | Haskell | Intermediate | Functional & Polyglot | Library and JSON parser
 - [ ] 130 | CHIP-8 Emulator | Rust | Intermediate | Embedded & Emulation | Full CHIP-8 with display and input
 - [ ] 131 | Bug Tracker | Django | Intermediate | Full-Stack Apps | Issues, labels, assignees

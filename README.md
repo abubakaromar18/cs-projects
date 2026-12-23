@@ -136,3 +136,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 125 | [Expense Tracker (Android)](projects/125-expense-tracker-android/) | Kotlin (Jetpack Compose) | Intermediate |
 | 126 | [Infrastructure as Code](projects/126-infrastructure-as-code/) | Terraform | Intermediate |
 | 127 | [Consistent Hashing Ring](projects/127-consistent-hashing-ring/) | Python | Intermediate |
+| 128 | [Fractal Explorer](projects/128-fractal-explorer/) | Rust | Intermediate |

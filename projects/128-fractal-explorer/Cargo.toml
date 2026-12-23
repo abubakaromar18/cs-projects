@@ -1,0 +1,21 @@
+[package]
+name = "fractal-explorer"
+version = "0.1.0"
+edition = "2021"
+description = "Multithreaded Mandelbrot / Julia explorer with deep zoom sequences, PNG/PPM output and ASCII preview"
+license = "MIT"
+
+[lib]
+name = "fractal"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fractal"
+path = "src/main.rs"
+
+# No external crates: threading uses std::thread::scope, and the PNG encoder
+# (CRC-32, Adler-32, stored DEFLATE) is implemented in-tree.
+[dependencies]
+
+[profile.release]
+opt-level = 3
