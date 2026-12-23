@@ -132,7 +132,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 124 | ETL Pipeline | Python (Airflow-style) | Intermediate | Data Engineering & Analysis | Extract, transform, load with DAGs → [folder](projects/124-etl-pipeline/)
 - [x] 125 | Expense Tracker (Android) | Kotlin (Jetpack Compose) | Intermediate | Mobile & Desktop Apps | Categories, charts, Room DB → [folder](projects/125-expense-tracker-android/)
 - [x] 126 | Infrastructure as Code | Terraform | Intermediate | DevOps & Cloud | VPC, compute, database modules → [folder](projects/126-infrastructure-as-code/)
-- [ ] 127 | Consistent Hashing Ring | Python | Intermediate | Distributed Systems | Virtual nodes and rebalancing demo
+- [x] 127 | Consistent Hashing Ring | Python | Intermediate | Distributed Systems | Virtual nodes and rebalancing demo → [folder](projects/127-consistent-hashing-ring/)
 - [ ] 128 | Fractal Explorer | Rust | Intermediate | Graphics & Simulation | Mandelbrot zoom with multithreading
 - [ ] 129 | Parser Combinators | Haskell | Intermediate | Functional & Polyglot | Library and JSON parser
 - [ ] 130 | CHIP-8 Emulator | Rust | Intermediate | Embedded & Emulation | Full CHIP-8 with display and input
