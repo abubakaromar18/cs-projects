@@ -1,0 +1,5 @@
+{"name": "City Library", "open": true, "books": [
+  {"title": "Structure and Interpretation of Computer Programs", "authors": ["Abelson", "Sussman"], "year": 1985, "rating": 4.7},
+  {"title": "Types and Programming Languages", "authors": ["Pierce"], "year": 2002, "rating": 4.6},
+  {"title": "Purely Functional Data Structures", "authors": ["Okasaki"], "year": 1998, "rating": 4.5}
+], "tags": ["cs", "fp", "caf\u00e9 \ud83d\udcda"], "address": null}
