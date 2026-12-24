@@ -1,0 +1,21 @@
+[package]
+name = "chip8-emulator"
+version = "0.1.0"
+edition = "2021"
+description = "A complete CHIP-8 interpreter with terminal display, keyboard input, assembler and disassembler"
+license = "MIT"
+
+[lib]
+name = "chip8"
+path = "src/lib.rs"
+
+[[bin]]
+name = "chip8"
+path = "src/main.rs"
+
+# No external crates: the terminal front end uses ANSI escapes and `stty`,
+# and the random number generator is an in-tree xorshift.
+[dependencies]
+
+[profile.release]
+opt-level = 3

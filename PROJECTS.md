@@ -135,7 +135,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 127 | Consistent Hashing Ring | Python | Intermediate | Distributed Systems | Virtual nodes and rebalancing demo → [folder](projects/127-consistent-hashing-ring/)
 - [x] 128 | Fractal Explorer | Rust | Intermediate | Graphics & Simulation | Mandelbrot zoom with multithreading → [folder](projects/128-fractal-explorer/)
 - [x] 129 | Parser Combinators | Haskell | Intermediate | Functional & Polyglot | Library and JSON parser → [folder](projects/129-parser-combinators/)
-- [ ] 130 | CHIP-8 Emulator | Rust | Intermediate | Embedded & Emulation | Full CHIP-8 with display and input
+- [x] 130 | CHIP-8 Emulator | Rust | Intermediate | Embedded & Emulation | Full CHIP-8 with display and input → [folder](projects/130-chip-8-emulator/)
 - [ ] 131 | Bug Tracker | Django | Intermediate | Full-Stack Apps | Issues, labels, assignees
 - [ ] 132 | Symbolic Differentiator | Python | Intermediate | Math & Scientific Computing | Derivative and simplification
 - [ ] 133 | Regex Tester | Svelte | Intermediate | Web Frontend | Live regex matching with group highlighting and explanations
