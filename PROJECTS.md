@@ -137,7 +137,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 129 | Parser Combinators | Haskell | Intermediate | Functional & Polyglot | Library and JSON parser → [folder](projects/129-parser-combinators/)
 - [x] 130 | CHIP-8 Emulator | Rust | Intermediate | Embedded & Emulation | Full CHIP-8 with display and input → [folder](projects/130-chip-8-emulator/)
 - [x] 131 | Bug Tracker | Django | Intermediate | Full-Stack Apps | Issues, labels, assignees → [folder](projects/131-bug-tracker/)
-- [ ] 132 | Symbolic Differentiator | Python | Intermediate | Math & Scientific Computing | Derivative and simplification
+- [x] 132 | Symbolic Differentiator | Python | Intermediate | Math & Scientific Computing | Derivative and simplification → [folder](projects/132-symbolic-differentiator/)
 - [ ] 133 | Regex Tester | Svelte | Intermediate | Web Frontend | Live regex matching with group highlighting and explanations
 - [ ] 134 | Rate Limiter Service | Go | Intermediate | Backend & APIs | Token-bucket and sliding-window limiter as middleware
 - [ ] 135 | Git Stats Reporter | Go | Intermediate | CLI Tools | Commit activity, top authors, churn from git log
