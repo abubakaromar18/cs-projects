@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Labels · Bug Tracker{% endblock %}
+{% block content %}
+<h1>Labels</h1>
+<div class="card">
+  {% for label in labels %}
+  <div class="row">
+    <span class="label" style="background:{{ label.color }};color:{{ label.text_color }}">{{ label.name }}</span>
+    <span class="muted">{{ label.description }}</span>
+    <a style="float:right" href="{% url 'issues:list' %}?label={{ label.name|urlencode }}&status=active">{{ label.open_count }} not closed</a>
+  </div>
+  {% empty %}<div class="row muted">No labels yet.</div>{% endfor %}
+</div>
+{% if can_manage %}
+<h2>New label</h2>
+<form method="post" class="card" style="padding:1rem">{% csrf_token %}{{ form.as_p }}<button class="btn primary">Create label</button></form>
+{% endif %}
+{% endblock %}

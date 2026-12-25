@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{% if creating %}New issue{% else %}Edit #{{ issue.pk }}{% endif %} · Bug Tracker{% endblock %}
+{% block content %}
+<h1>{% if creating %}New issue{% else %}Edit #{{ issue.pk }}{% endif %}</h1>
+<form method="post" class="card" style="padding:1rem">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button class="btn primary">{% if creating %}Create issue{% else %}Save changes{% endif %}</button>
+  <a class="btn" href="{% if creating %}{% url 'issues:list' %}{% else %}{{ issue.get_absolute_url }}{% endif %}">Cancel</a>
+</form>
+{% endblock %}

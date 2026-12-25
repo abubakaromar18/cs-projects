@@ -139,3 +139,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 128 | [Fractal Explorer](projects/128-fractal-explorer/) | Rust | Intermediate |
 | 129 | [Parser Combinators](projects/129-parser-combinators/) | Haskell | Intermediate |
 | 130 | [CHIP-8 Emulator](projects/130-chip-8-emulator/) | Rust | Intermediate |
+| 131 | [Bug Tracker](projects/131-bug-tracker/) | Django | Intermediate |

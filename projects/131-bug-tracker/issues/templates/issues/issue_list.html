@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Issues · Bug Tracker{% endblock %}
+{% block content %}
+<div style="display:flex; justify-content:space-between; align-items:center">
+  <h1>Issues <span class="muted" style="font-size:16px">{{ counts.active }} active · {{ counts.done }} done</span></h1>
+  <a class="btn primary" href="{% url 'issues:create' %}">New issue</a>
+</div>
+
+<form method="get" style="display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1rem">
+  <input type="search" name="q" value="{{ params.q }}" placeholder="Search issues">
+  <select name="status">
+    <option value="">Any status</option>
+    <option value="active" {% if params.status == "active" %}selected{% endif %}>Active</option>
+    {% for value, name in statuses %}<option value="{{ value }}" {% if params.status == value %}selected{% endif %}>{{ name }}</option>{% endfor %}
+  </select>
+  <select name="assignee">
+    <option value="">Anyone</option>
+    <option value="me" {% if params.assignee == "me" %}selected{% endif %}>Assigned to me</option>
+    <option value="none" {% if params.assignee == "none" %}selected{% endif %}>Unassigned</option>
+    {% for u in users %}<option value="{{ u.username }}" {% if params.assignee == u.username %}selected{% endif %}>{{ u.username }}</option>{% endfor %}
+  </select>
+  <select name="label">
+    <option value="">Any label</option>
+    {% for l in labels %}<option value="{{ l.name }}" {% if l.name in selected_labels %}selected{% endif %}>{{ l.name }}</option>{% endfor %}
+  </select>
+  <select name="priority">
+    <option value="">Any priority</option>
+    {% for value, name in priorities %}<option value="{{ value }}" {% if params.priority == value|stringformat:"d" %}selected{% endif %}>{{ name }}+</option>{% endfor %}
+  </select>
+  <select name="sort">
+    {% for key in sort_options %}<option value="{{ key }}" {% if params.sort == key %}selected{% endif %}>Sort: {{ key }}</option>{% endfor %}
+  </select>
+  <button class="btn">Filter</button>
+</form>
+
+<div class="card">
+  {% for issue in page %}
+  <div class="row">
+    <span class="status status-{{ issue.status }}">{{ issue.get_status_display }}</span>
+    <a href="{{ issue.get_absolute_url }}"><strong>{{ issue.title }}</strong></a>
+    {% include "issues/_labels.html" with labels=issue.labels.all %}
+    <div class="muted" style="font-size:13px">
+      #{{ issue.pk }} · {{ issue.get_priority_display }} · opened {{ issue.created_at|timesince }} ago by {{ issue.reporter }}
+      {% if issue.assignee %}· assigned to {{ issue.assignee }}{% endif %}
+      {% if issue.num_comments %}· 💬 {{ issue.num_comments }}{% endif %}
+    </div>
+  </div>
+  {% empty %}
+  <div class="row muted">No issues match these filters.</div>
+  {% endfor %}
+</div>
+
+{% if page.has_other_pages %}
+<p>
+  {% if page.has_previous %}<a class="btn" href="?{{ query }}&page={{ page.previous_page_number }}">← Previous</a>{% endif %}
+  Page {{ page.number }} of {{ page.paginator.num_pages }}
+  {% if page.has_next %}<a class="btn" href="?{{ query }}&page={{ page.next_page_number }}">Next →</a>{% endif %}
+</p>
+{% endif %}
+{% endblock %}

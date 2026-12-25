@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}#{{ issue.pk }} {{ issue.title }} · Bug Tracker{% endblock %}
+{% block content %}
+<h1>{{ issue.title }} <span class="muted">#{{ issue.pk }}</span></h1>
+<p>
+  <span class="status status-{{ issue.status }}">{{ issue.get_status_display }}</span>
+  <strong>{{ issue.reporter }}</strong> opened this {{ issue.created_at|timesince }} ago ·
+  priority <strong>{{ issue.get_priority_display }}</strong> ·
+  {% if issue.assignee %}assigned to <strong>{{ issue.assignee }}</strong>{% else %}<span class="muted">unassigned</span>{% endif %}
+  {% include "issues/_labels.html" with labels=issue.labels.all %}
+</p>
+
+<p>
+  {% if can_edit %}<a class="btn" href="{% url 'issues:edit' issue.pk %}">Edit</a>{% endif %}
+  {% if can_self_assign %}
+  <form class="inline" method="post" action="{% url 'issues:assign_to_me' issue.pk %}">{% csrf_token %}<button class="btn">Assign to me</button></form>
+  {% endif %}
+  {% if can_edit and status_form.fields.status.choices %}
+  <form class="inline" method="post" action="{% url 'issues:transition' issue.pk %}">
+    {% csrf_token %}{{ status_form.status }} <button class="btn">Change status</button>
+  </form>
+  {% endif %}
+</p>
+
+<div class="card" style="padding:1rem; margin-bottom:1rem; white-space:pre-wrap">{{ issue.description|default:"No description provided." }}</div>
+
+<h2>Activity</h2>
+<div class="card">
+  {% for kind, item in timeline %}
+  <div class="row">
+    {% if kind == "comment" %}
+      <strong>{{ item.author }}</strong> <span class="muted">commented {{ item.created_at|timesince }} ago</span>
+      <div style="white-space:pre-wrap">{{ item.body }}</div>
+    {% else %}
+      <span class="muted">• <strong>{{ item.actor|default:"someone" }}</strong> {{ item.get_kind_display }}
+      {% if item.kind != "created" %}from “{{ item.old_value|default:"none" }}” to “{{ item.new_value|default:"none" }}”{% endif %}
+      · {{ item.created_at|timesince }} ago</span>
+    {% endif %}
+  </div>
+  {% empty %}<div class="row muted">No activity yet.</div>{% endfor %}
+</div>
+
+<form method="post" action="{% url 'issues:comment' issue.pk %}" style="margin-top:1rem">
+  {% csrf_token %}{{ comment_form.body }}
+  <button class="btn primary">Comment</button>
+</form>
+{% endblock %}

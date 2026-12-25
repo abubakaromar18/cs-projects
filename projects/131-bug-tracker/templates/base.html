@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Bug Tracker{% endblock %}</title>
+  <style>
+    :root { --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --bg:#f6f8fa; --accent:#0969da; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:15px/1.5 system-ui, sans-serif; color:var(--fg); }
+    header { background:#24292f; color:#fff; padding:.6rem 1.5rem; display:flex; gap:1.5rem; align-items:center; }
+    header a { color:#fff; text-decoration:none; }
+    header .spacer { flex:1; }
+    main { max-width: 980px; margin: 1.5rem auto; padding: 0 1rem; }
+    a { color: var(--accent); }
+    .btn { display:inline-block; padding:.35rem .8rem; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); cursor:pointer; font:inherit; text-decoration:none; }
+    .btn.primary { background:#1f883d; border-color:#1f883d; color:#fff; }
+    .label { display:inline-block; padding:0 .5rem; border-radius:999px; font-size:12px; font-weight:600; }
+    .status { padding:.1rem .6rem; border-radius:999px; color:#fff; font-size:13px; }
+    .status-open { background:#1f883d; } .status-in_progress { background:#bf8700; }
+    .status-resolved { background:#8250df; } .status-closed { background:#59636e; }
+    .muted { color: var(--muted); }
+    .card { border:1px solid var(--line); border-radius:6px; }
+    .row { padding:.6rem 1rem; border-top:1px solid var(--line); }
+    .row:first-child { border-top:none; }
+    .messages li { list-style:none; padding:.5rem 1rem; border-radius:6px; background:#ddf4ff; margin-bottom:.5rem; }
+    .messages li.error { background:#ffebe9; }
+    form.inline { display:inline; }
+    input[type=text], input[type=password], input[type=search], textarea, select { font:inherit; padding:.3rem .5rem; border:1px solid var(--line); border-radius:6px; }
+    textarea { width:100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="{% url 'issues:list' %}"><strong>🐞 Bug Tracker</strong></a>
+    <a href="{% url 'issues:labels' %}">Labels</a>
+    <span class="spacer"></span>
+    {% if user.is_authenticated %}
+      <span>{{ user.username }}</span>
+      <form class="inline" method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="btn">Sign out</button></form>
+    {% endif %}
+  </header>
+  <main>
+    {% if messages %}<ul class="messages" style="padding:0">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul>{% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
