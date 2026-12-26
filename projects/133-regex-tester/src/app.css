@@ -1,0 +1,78 @@
+/* Theme tokens: light by default, dark via prefers-color-scheme. The six
+   --g* colours are shared by highlights, the match table and explanations
+   so a group looks the same everywhere. */
+:root {
+  --bg: #ffffff;
+  --panel: #f7f7f9;
+  --text: #1d1f23;
+  --muted: #5d6470;
+  --border: #d8dbe0;
+  --accent: #3b5bdb;
+  --error: #c92a2a;
+  --match: #fff3bf;
+  --match-alt: #ffe8a3;
+  --g0: #a5d8ff;
+  --g1: #b2f2bb;
+  --g2: #ffc9c9;
+  --g3: #d0bfff;
+  --g4: #ffd8a8;
+  --g5: #99e9f2;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181d;
+    --panel: #1e2128;
+    --text: #e6e8ec;
+    --muted: #9aa1ad;
+    --border: #333844;
+    --accent: #7c9cff;
+    --error: #ff8787;
+    --match: #5c4d14;
+    --match-alt: #6e5c18;
+    --g0: #1c4f7a;
+    --g1: #22603a;
+    --g2: #7a2b2b;
+    --g3: #4b3a85;
+    --g4: #7a4d1a;
+    --g5: #155e66;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+code { font-family: var(--mono); }
+
+button, select, input, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button, select {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+}
+
+button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.g0 { background: var(--g0); }
+.g1 { background: var(--g1); }
+.g2 { background: var(--g2); }
+.g3 { background: var(--g3); }
+.g4 { background: var(--g4); }
+.g5 { background: var(--g5); }
