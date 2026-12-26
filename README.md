@@ -142,3 +142,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 131 | [Bug Tracker](projects/131-bug-tracker/) | Django | Intermediate |
 | 132 | [Symbolic Differentiator](projects/132-symbolic-differentiator/) | Python | Intermediate |
 | 133 | [Regex Tester](projects/133-regex-tester/) | Svelte | Intermediate |
+| 134 | [Rate Limiter Service](projects/134-rate-limiter-service/) | Go | Intermediate |
