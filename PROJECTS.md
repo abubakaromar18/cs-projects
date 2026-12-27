@@ -140,7 +140,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 132 | Symbolic Differentiator | Python | Intermediate | Math & Scientific Computing | Derivative and simplification → [folder](projects/132-symbolic-differentiator/)
 - [x] 133 | Regex Tester | Svelte | Intermediate | Web Frontend | Live regex matching with group highlighting and explanations → [folder](projects/133-regex-tester/)
 - [x] 134 | Rate Limiter Service | Go | Intermediate | Backend & APIs | Token-bucket and sliding-window limiter as middleware → [folder](projects/134-rate-limiter-service/)
-- [ ] 135 | Git Stats Reporter | Go | Intermediate | CLI Tools | Commit activity, top authors, churn from git log
+- [x] 135 | Git Stats Reporter | Go | Intermediate | CLI Tools | Commit activity, top authors, churn from git log → [folder](projects/135-git-stats-reporter/)
 - [ ] 136 | Hash Map From Scratch | C | Intermediate | Data Structures & Algorithms | Open addressing with resizing and benchmarks
 - [ ] 137 | Thread Pool | C++ | Intermediate | Systems & Operating Systems | Work queue with futures and graceful shutdown
 - [ ] 138 | Packet Sniffer | Python (scapy) | Intermediate | Networking | Capture and decode Ethernet/IP/TCP headers

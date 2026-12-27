@@ -143,3 +143,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 132 | [Symbolic Differentiator](projects/132-symbolic-differentiator/) | Python | Intermediate |
 | 133 | [Regex Tester](projects/133-regex-tester/) | Svelte | Intermediate |
 | 134 | [Rate Limiter Service](projects/134-rate-limiter-service/) | Go | Intermediate |
+| 135 | [Git Stats Reporter](projects/135-git-stats-reporter/) | Go | Intermediate |
