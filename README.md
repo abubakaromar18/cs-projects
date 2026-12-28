@@ -146,3 +146,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 135 | [Git Stats Reporter](projects/135-git-stats-reporter/) | Go | Intermediate |
 | 136 | [Hash Map From Scratch](projects/136-hash-map-from-scratch/) | C | Intermediate |
 | 137 | [Thread Pool](projects/137-thread-pool/) | C++ | Intermediate |
+| 138 | [Packet Sniffer](projects/138-packet-sniffer/) | Python (scapy) | Intermediate |
