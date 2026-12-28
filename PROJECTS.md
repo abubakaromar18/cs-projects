@@ -142,7 +142,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 134 | Rate Limiter Service | Go | Intermediate | Backend & APIs | Token-bucket and sliding-window limiter as middleware → [folder](projects/134-rate-limiter-service/)
 - [x] 135 | Git Stats Reporter | Go | Intermediate | CLI Tools | Commit activity, top authors, churn from git log → [folder](projects/135-git-stats-reporter/)
 - [x] 136 | Hash Map From Scratch | C | Intermediate | Data Structures & Algorithms | Open addressing with resizing and benchmarks → [folder](projects/136-hash-map-from-scratch/)
-- [ ] 137 | Thread Pool | C++ | Intermediate | Systems & Operating Systems | Work queue with futures and graceful shutdown
+- [x] 137 | Thread Pool | C++ | Intermediate | Systems & Operating Systems | Work queue with futures and graceful shutdown → [folder](projects/137-thread-pool/)
 - [ ] 138 | Packet Sniffer | Python (scapy) | Intermediate | Networking | Capture and decode Ethernet/IP/TCP headers
 - [ ] 139 | SQL Query Parser | Python | Intermediate | Databases & Storage | Parse SELECT/WHERE/JOIN into AST
 - [ ] 140 | Tree-walking Interpreter | Go | Intermediate | Compilers & Interpreters | Monkey-style language with tests
