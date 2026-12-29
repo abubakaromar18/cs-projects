@@ -144,7 +144,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 136 | Hash Map From Scratch | C | Intermediate | Data Structures & Algorithms | Open addressing with resizing and benchmarks → [folder](projects/136-hash-map-from-scratch/)
 - [x] 137 | Thread Pool | C++ | Intermediate | Systems & Operating Systems | Work queue with futures and graceful shutdown → [folder](projects/137-thread-pool/)
 - [x] 138 | Packet Sniffer | Python (scapy) | Intermediate | Networking | Capture and decode Ethernet/IP/TCP headers → [folder](projects/138-packet-sniffer/)
-- [ ] 139 | SQL Query Parser | Python | Intermediate | Databases & Storage | Parse SELECT/WHERE/JOIN into AST
+- [x] 139 | SQL Query Parser | Python | Intermediate | Databases & Storage | Parse SELECT/WHERE/JOIN into AST → [folder](projects/139-sql-query-parser/)
 - [ ] 140 | Tree-walking Interpreter | Go | Intermediate | Compilers & Interpreters | Monkey-style language with tests
 - [ ] 141 | Platformer | C# (MonoGame) | Intermediate | Games | Tile maps, physics, enemies
 - [ ] 142 | Encrypted Notes App | TypeScript (WebCrypto) | Intermediate | Security | AES-GCM notes with PBKDF2
