@@ -148,3 +148,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 137 | [Thread Pool](projects/137-thread-pool/) | C++ | Intermediate |
 | 138 | [Packet Sniffer](projects/138-packet-sniffer/) | Python (scapy) | Intermediate |
 | 139 | [SQL Query Parser](projects/139-sql-query-parser/) | Python | Intermediate |
+| 140 | [Tree-walking Interpreter](projects/140-tree-walking-interpreter/) | Go | Intermediate |
