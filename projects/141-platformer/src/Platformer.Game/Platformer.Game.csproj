@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The playable MonoGame (DesktopGL) front end. It draws everything with a 1x1 white
+    texture, so no content pipeline (.mgcb) or asset files are needed.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Platformer.Game</RootNamespace>
+    <RollForward>Major</RollForward>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.2.1105" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Platformer.Core\Platformer.Core.csproj" />
+  </ItemGroup>
+</Project>

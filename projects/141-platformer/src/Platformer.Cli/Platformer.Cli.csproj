@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Headless demo: runs a scripted input sequence through the simulation and prints ASCII frames. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Platformer.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Platformer.Core\Platformer.Core.csproj" />
+  </ItemGroup>
+</Project>

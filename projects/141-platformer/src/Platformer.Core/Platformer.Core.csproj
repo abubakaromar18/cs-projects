@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The whole game simulation: tile maps, collision, player/enemy physics, scoring.
+    It has no MonoGame dependency (it uses System.Numerics.Vector2), so it can be
+    unit-tested headlessly and driven by any front end.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Platformer.Core</RootNamespace>
+  </PropertyGroup>
+</Project>
