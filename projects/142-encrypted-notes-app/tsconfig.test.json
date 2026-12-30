@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "build-test",
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "sourceMap": false
+  },
+  "include": ["src/core/**/*.ts", "test/**/*.ts"]
+}

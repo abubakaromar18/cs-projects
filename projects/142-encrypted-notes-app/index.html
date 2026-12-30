@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Strict CSP: only our own script and styles, no inline code, no network. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Encrypted Notes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app" aria-live="polite"></main>
+
+    <!-- First run: create a vault -->
+    <template id="tpl-setup">
+      <section class="card auth">
+        <h1>🔐 Encrypted Notes</h1>
+        <p class="muted">
+          Create a vault. Notes are encrypted in this browser with AES-256-GCM, under a key derived from your
+          password. The password is never stored, and it cannot be recovered.
+        </p>
+        <form id="setup-form" autocomplete="off">
+          <label>Password <input type="password" name="password" required autocomplete="new-password" /></label>
+          <div class="meter" aria-hidden="true"><span id="meter-bar"></span></div>
+          <p id="strength" class="muted small"></p>
+          <label>Confirm password <input type="password" name="confirm" required autocomplete="new-password" /></label>
+          <p class="error" id="setup-error" role="alert"></p>
+          <button type="submit" class="primary">Create vault</button>
+        </form>
+        <p class="small muted">Already have a vault file? <button type="button" class="link" id="setup-import">Import it</button></p>
+      </section>
+    </template>
+
+    <!-- Returning user: unlock -->
+    <template id="tpl-unlock">
+      <section class="card auth">
+        <h1>🔒 Vault locked</h1>
+        <p class="muted" id="unlock-info"></p>
+        <form id="unlock-form" autocomplete="off">
+          <label>Password <input type="password" name="password" required autocomplete="current-password" autofocus /></label>
+          <p class="error" id="unlock-error" role="alert"></p>
+          <button type="submit" class="primary">Unlock</button>
+        </form>
+        <p class="small muted">
+          <button type="button" class="link" id="unlock-import">Import a different vault</button> ·
+          <button type="button" class="link danger" id="unlock-reset">Erase this vault</button>
+        </p>
+      </section>
+    </template>
+
+    <!-- Unlocked: the notes workspace -->
+    <template id="tpl-main">
+      <div class="workspace">
+        <header class="toolbar">
+          <strong>🔓 Encrypted Notes</strong>
+          <span class="spacer"></span>
+          <button type="button" id="btn-new" class="primary">New note</button>
+          <button type="button" id="btn-export">Export</button>
+          <button type="button" id="btn-import">Import</button>
+          <button type="button" id="btn-password">Change password</button>
+          <button type="button" id="btn-lock">Lock</button>
+        </header>
+        <aside class="sidebar">
+          <input type="search" id="search" placeholder="Search notes…" aria-label="Search notes" />
+          <ul id="note-list" class="note-list"></ul>
+          <p class="small muted" id="list-footer"></p>
+        </aside>
+        <section class="editor">
+          <div id="editor-empty" class="muted empty">Select a note, or create a new one.</div>
+          <form id="editor-form" hidden>
+            <input id="note-title" name="title" placeholder="Title" maxlength="200" aria-label="Title" />
+            <textarea id="note-body" name="body" placeholder="Write something private…" aria-label="Body"></textarea>
+            <div class="editor-actions">
+              <span id="note-status" class="small muted"></span>
+              <span class="spacer"></span>
+              <button type="button" id="btn-delete" class="danger">Delete</button>
+              <button type="submit" class="primary">Save</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </template>
+
+    <dialog id="pw-dialog">
+      <form id="pw-form" method="dialog" autocomplete="off">
+        <h2>Change password</h2>
+        <p class="small muted">Every note is decrypted and re-encrypted under a new key with a new salt.</p>
+        <label>Current password <input type="password" name="current" required autocomplete="current-password" /></label>
+        <label>New password <input type="password" name="next" required autocomplete="new-password" /></label>
+        <label>Confirm new password <input type="password" name="confirm" required autocomplete="new-password" /></label>
+        <p class="error" id="pw-error" role="alert"></p>
+        <div class="editor-actions">
+          <span class="spacer"></span>
+          <button type="button" id="pw-cancel">Cancel</button>
+          <button type="submit" class="primary" value="ok">Change</button>
+        </div>
+      </form>
+    </dialog>
+
+    <input type="file" id="import-file" accept="application/json,.json" hidden />
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <script type="module" src="dist/ui/app.js"></script>
+  </body>
+</html>
