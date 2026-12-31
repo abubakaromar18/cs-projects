@@ -1,0 +1,20 @@
+203.0.113.5 - - [12/Mar/2026:09:00:01 +0000] "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0 (X11; Linux x86_64)" 0.012
+203.0.113.5 - - [12/Mar/2026:09:00:02 +0000] "GET /static/app.js HTTP/1.1" 200 48211 "http://localhost/" "Mozilla/5.0 (X11; Linux x86_64)" 0.004
+198.51.100.7 - alice [12/Mar/2026:09:05:12 +0000] "POST /api/login HTTP/1.1" 200 321 "http://localhost/login" "curl/8.5.0" 0.087
+198.51.100.7 - alice [12/Mar/2026:09:05:13 +0000] "GET /api/items?page=1 HTTP/1.1" 200 2048 "-" "curl/8.5.0" 0.031
+198.51.100.7 - alice [12/Mar/2026:09:05:14 +0000] "GET /api/items?page=2 HTTP/1.1" 200 2011 "-" "curl/8.5.0" 0.029
+192.0.2.44 - - [12/Mar/2026:09:17:40 +0000] "GET /missing HTTP/1.1" 404 153 "-" "Mozilla/5.0 (Macintosh)" 0.002
+192.0.2.44 - - [12/Mar/2026:09:17:41 +0000] "GET /favicon.ico HTTP/1.1" 304 - "-" "Mozilla/5.0 (Macintosh)" 0.001
+this line is garbage and should be counted as a parse error
+203.0.113.5 - - [12/Mar/2026:09:42:09 +0000] "GET /api/report HTTP/1.1" 500 87 "-" "Mozilla/5.0 (X11; Linux x86_64)" 1.250
+203.0.113.5 - - [12/Mar/2026:09:42:15 +0000] "GET /api/report HTTP/1.1" 502 87 "-" "Mozilla/5.0 (X11; Linux x86_64)" 2.004
+
+198.51.100.7 - alice [12/Mar/2026:10:01:00 +0000] "DELETE /api/items/42 HTTP/1.1" 204 0 "-" "curl/8.5.0" 0.045
+198.51.100.7 - alice [12/Mar/2026:10:01:30 +0000] "GET /api/items?page=1 HTTP/1.1" 200 1990 "-" "curl/8.5.0" 0.033
+192.0.2.44 - - [12/Mar/2026:10:15:02 +0000] "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0 (Macintosh)" 0.010
+192.0.2.44 - - [12/Mar/2026:10:15:03 +0000] "GET /static/app.js HTTP/1.1" 200 48211 "http://localhost/" "Mozilla/5.0 (Macintosh)" 0.005
+203.0.113.9 - - [12/Mar/2026:10:30:55 +0000] "GET /admin HTTP/1.1" 403 199 "-" "python-requests/2.32" 0.003
+203.0.113.9 - - [12/Mar/2026:10:31:00 +0000] "\x16\x03\x01" 400 166 "-" "-" 0.000
+198.51.100.7 - alice [12/Mar/2026:11:00:00 +0000] "GET /api/report HTTP/1.1" 200 9876 "-" "curl/8.5.0" 0.640
+203.0.113.5 - - [12/Mar/2026:11:20:10 +0000] "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0 (X11; Linux x86_64)" 0.011
+203.0.113.5 - - [12/Mar/2026:11:20:11 +0000] "GET /health HTTP/1.1" 200 2

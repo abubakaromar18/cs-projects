@@ -152,3 +152,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 141 | [Platformer](projects/141-platformer/) | C# (MonoGame) | Intermediate |
 | 142 | [Encrypted Notes App](projects/142-encrypted-notes-app/) | TypeScript (WebCrypto) | Intermediate |
 | 143 | [Movie Recommender](projects/143-movie-recommender/) | Python | Intermediate |
+| 144 | [Log Analyzer](projects/144-log-analyzer/) | Go | Intermediate |

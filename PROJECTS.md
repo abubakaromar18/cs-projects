@@ -149,7 +149,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 141 | Platformer | C# (MonoGame) | Intermediate | Games | Tile maps, physics, enemies → [folder](projects/141-platformer/)
 - [x] 142 | Encrypted Notes App | TypeScript (WebCrypto) | Intermediate | Security | AES-GCM notes with PBKDF2 → [folder](projects/142-encrypted-notes-app/)
 - [x] 143 | Movie Recommender | Python | Intermediate | Machine Learning & AI | Collaborative filtering with matrix factorization → [folder](projects/143-movie-recommender/)
-- [ ] 144 | Log Analyzer | Go | Intermediate | Data Engineering & Analysis | Parse access logs into metrics
+- [x] 144 | Log Analyzer | Go | Intermediate | Data Engineering & Analysis | Parse access logs into metrics → [folder](projects/144-log-analyzer/)
 - [ ] 145 | Habit Tracker (iOS) | Swift (SwiftUI) | Intermediate | Mobile & Desktop Apps | Streaks and widgets
 - [ ] 146 | Kubernetes Deployment | Helm | Intermediate | DevOps & Cloud | Chart with config, secrets, autoscaling
 - [ ] 147 | Vector Clocks Demo | Elixir | Intermediate | Distributed Systems | Causality tracking between processes
