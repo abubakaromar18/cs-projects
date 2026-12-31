@@ -151,3 +151,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 140 | [Tree-walking Interpreter](projects/140-tree-walking-interpreter/) | Go | Intermediate |
 | 141 | [Platformer](projects/141-platformer/) | C# (MonoGame) | Intermediate |
 | 142 | [Encrypted Notes App](projects/142-encrypted-notes-app/) | TypeScript (WebCrypto) | Intermediate |
+| 143 | [Movie Recommender](projects/143-movie-recommender/) | Python | Intermediate |
