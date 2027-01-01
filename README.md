@@ -153,3 +153,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 142 | [Encrypted Notes App](projects/142-encrypted-notes-app/) | TypeScript (WebCrypto) | Intermediate |
 | 143 | [Movie Recommender](projects/143-movie-recommender/) | Python | Intermediate |
 | 144 | [Log Analyzer](projects/144-log-analyzer/) | Go | Intermediate |
+| 145 | [Habit Tracker (iOS)](projects/145-habit-tracker-ios/) | Swift (SwiftUI) | Intermediate |
