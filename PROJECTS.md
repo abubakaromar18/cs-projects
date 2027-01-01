@@ -151,7 +151,7 @@ Format: `- [ ] NNN | Title | Language/stack | Level | Area | Description`
 - [x] 143 | Movie Recommender | Python | Intermediate | Machine Learning & AI | Collaborative filtering with matrix factorization → [folder](projects/143-movie-recommender/)
 - [x] 144 | Log Analyzer | Go | Intermediate | Data Engineering & Analysis | Parse access logs into metrics → [folder](projects/144-log-analyzer/)
 - [x] 145 | Habit Tracker (iOS) | Swift (SwiftUI) | Intermediate | Mobile & Desktop Apps | Streaks and widgets → [folder](projects/145-habit-tracker-ios/)
-- [ ] 146 | Kubernetes Deployment | Helm | Intermediate | DevOps & Cloud | Chart with config, secrets, autoscaling
+- [x] 146 | Kubernetes Deployment | Helm | Intermediate | DevOps & Cloud | Chart with config, secrets, autoscaling → [folder](projects/146-kubernetes-deployment/)
 - [ ] 147 | Vector Clocks Demo | Elixir | Intermediate | Distributed Systems | Causality tracking between processes
 - [ ] 148 | Cloth Simulation | JavaScript | Intermediate | Graphics & Simulation | Verlet integration
 - [ ] 149 | Expression Simplifier | OCaml | Intermediate | Functional & Polyglot | Symbolic algebra simplification

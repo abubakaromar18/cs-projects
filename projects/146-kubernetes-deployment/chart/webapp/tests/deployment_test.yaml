@@ -1,0 +1,71 @@
+# helm-unittest suite: `helm unittest chart/webapp`
+# (plugin: https://github.com/helm-unittest/helm-unittest)
+suite: deployment
+templates:
+  - deployment.yaml
+  - configmap.yaml
+  - secret.yaml
+release:
+  name: rel
+  namespace: shop
+tests:
+  - it: renders two hardened replicas by default
+    template: deployment.yaml
+    asserts:
+      - isKind:
+          of: Deployment
+      - equal:
+          path: metadata.name
+          value: rel-webapp
+      - equal:
+          path: spec.replicas
+          value: 2
+      - equal:
+          path: spec.template.spec.containers[0].image
+          value: ghcr.io/example/webapp:2.4.1
+      - equal:
+          path: spec.template.spec.containers[0].securityContext.readOnlyRootFilesystem
+          value: true
+      - equal:
+          path: spec.template.spec.securityContext.runAsNonRoot
+          value: true
+
+  - it: omits replicas when the HPA owns them
+    template: deployment.yaml
+    set:
+      autoscaling.enabled: true
+    asserts:
+      - notExists:
+          path: spec.replicas
+
+  - it: pins the image by digest
+    template: deployment.yaml
+    set:
+      image.digest: sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+    asserts:
+      - matchRegex:
+          path: spec.template.spec.containers[0].image
+          pattern: "@sha256:a{64}$"
+
+  - it: references an existing secret instead of creating one
+    template: deployment.yaml
+    set:
+      secrets.existingSecret: vault-synced
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].envFrom
+          content:
+            secretRef:
+              name: vault-synced
+      - notExists:
+          path: spec.template.metadata.annotations["checksum/secret"]
+
+  - it: fails when minReplicas exceeds maxReplicas
+    template: deployment.yaml
+    set:
+      autoscaling.enabled: true
+      autoscaling.minReplicas: 5
+      autoscaling.maxReplicas: 3
+    asserts:
+      - failedTemplate:
+          errorPattern: "must not exceed autoscaling.maxReplicas"

@@ -1,0 +1,162 @@
+# Default values for the webapp chart.
+# Every key is documented and validated by values.schema.json: a typo such as
+# `replicaCont` makes `helm install` fail instead of being silently ignored.
+
+# -- Override the chart name used in resource names.
+nameOverride: ""
+# -- Override the full resource name (release-chart) entirely.
+fullnameOverride: ""
+
+# -- Pod count when autoscaling is disabled. Ignored (and omitted from the
+# Deployment) when autoscaling.enabled is true, so `helm upgrade` never fights
+# the HPA.
+replicaCount: 2
+
+image:
+  repository: ghcr.io/example/webapp
+  # -- Defaults to the chart's appVersion.
+  tag: ""
+  # -- Pin by digest (sha256:...). Takes precedence over tag.
+  digest: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+
+serviceAccount:
+  create: true
+  # -- Name to use. Generated from the fullname when empty.
+  name: ""
+  annotations: {}
+  # -- Mount the API token only if the app talks to the Kubernetes API.
+  automountToken: false
+
+podAnnotations: {}
+podLabels: {}
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 10001
+  runAsGroup: 10001
+  fsGroup: 10001
+  seccompProfile:
+    type: RuntimeDefault
+
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop:
+      - ALL
+
+# -- Port the container listens on.
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 80
+  annotations: {}
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  hosts:
+    - host: webapp.local
+      paths:
+        - path: /
+          pathType: Prefix
+  tls: []
+  #  - secretName: webapp-tls
+  #    hosts: [webapp.local]
+
+# -- Non-secret environment variables, stored in a ConfigMap and loaded with
+# envFrom. Changing them rolls the pods (checksum/config annotation).
+config:
+  APP_ENV: production
+  LOG_LEVEL: info
+
+# -- Files mounted read-only at configMountPath, e.g. {"app.toml": "..."}.
+configFiles: {}
+configMountPath: /etc/webapp
+
+secrets:
+  # -- Use a Secret managed outside the chart (External Secrets, Sealed
+  # Secrets, SOPS...). When set, the chart creates no Secret of its own.
+  existingSecret: ""
+  # -- Plain-text key/values that the chart base64-encodes into a Secret.
+  # Pass them at install time (--set-file / -f secrets.yaml), never commit them.
+  data: {}
+
+extraEnv: []
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 256Mi
+
+probes:
+  liveness:
+    path: /healthz
+    initialDelaySeconds: 10
+    periodSeconds: 10
+    failureThreshold: 3
+  readiness:
+    path: /readyz
+    initialDelaySeconds: 2
+    periodSeconds: 5
+    failureThreshold: 3
+  startup:
+    enabled: true
+    path: /healthz
+    periodSeconds: 5
+    # -- periodSeconds x failureThreshold = max start-up time (150s).
+    failureThreshold: 30
+
+# -- Rolling update tuned for zero downtime: add a pod before removing one.
+strategy:
+  maxSurge: 25%
+  maxUnavailable: 0
+
+terminationGracePeriodSeconds: 30
+
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 10
+  # -- Average CPU utilisation (percent of requests) to aim for.
+  targetCPUUtilizationPercentage: 70
+  # -- Average memory utilisation to aim for. 0 disables the memory metric.
+  targetMemoryUtilizationPercentage: 0
+  # -- Passed through as the HPA's spec.behavior (scale-up/down policies).
+  behavior:
+    scaleDown:
+      stabilizationWindowSeconds: 300
+      policies:
+        - type: Percent
+          value: 50
+          periodSeconds: 60
+
+podDisruptionBudget:
+  enabled: true
+  # -- Set exactly one of minAvailable / maxUnavailable.
+  minAvailable: 1
+  maxUnavailable: ""
+
+networkPolicy:
+  enabled: false
+  # -- NetworkPolicyPeer list allowed to reach the pods. Empty means
+  # "any pod in the same namespace".
+  ingressFrom: []
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+# -- When empty, pods are spread across nodes (soft constraint).
+topologySpreadConstraints: []
+
+tests:
+  # -- Render the `helm test` connection-check pod.
+  enabled: true
+  image: busybox:1.36

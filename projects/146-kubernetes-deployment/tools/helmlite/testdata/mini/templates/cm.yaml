@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "mini.name" . }}
+  labels:
+    {{- toYaml .Values.labels | nindent 4 }}
+data:
+  missing: "{{ .Values.notThere }}"
+  release: {{ .Release.Name }}
+  template: {{ .Template.Name }}

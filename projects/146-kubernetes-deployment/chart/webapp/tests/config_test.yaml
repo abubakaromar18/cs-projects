@@ -1,0 +1,32 @@
+suite: config and secrets
+templates:
+  - configmap.yaml
+  - secret.yaml
+tests:
+  - it: stores config values as strings
+    template: configmap.yaml
+    set:
+      config.WORKERS: 8
+    documentIndex: 0
+    asserts:
+      - equal:
+          path: data.WORKERS
+          value: "8"
+
+  - it: base64-encodes chart-managed secrets
+    template: secret.yaml
+    set:
+      secrets.data.DATABASE_PASSWORD: s3cr3t
+    asserts:
+      - equal:
+          path: data.DATABASE_PASSWORD
+          value: czNjcjN0
+
+  - it: creates no Secret when an existing one is used
+    template: secret.yaml
+    set:
+      secrets.existingSecret: external
+      secrets.data.IGNORED: x
+    asserts:
+      - hasDocuments:
+          count: 0

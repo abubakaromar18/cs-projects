@@ -1,0 +1,16 @@
+apiVersion: v2
+name: webapp
+description: >-
+  A production-ready chart for a stateless HTTP service: Deployment, Service,
+  Ingress, ConfigMap, Secret, HorizontalPodAutoscaler, PodDisruptionBudget,
+  NetworkPolicy and a `helm test` hook.
+type: application
+version: 1.0.0
+appVersion: "2.4.1"
+kubeVersion: ">=1.23.0-0"
+keywords:
+  - webapp
+  - deployment
+  - autoscaling
+maintainers:
+  - name: cs-projects

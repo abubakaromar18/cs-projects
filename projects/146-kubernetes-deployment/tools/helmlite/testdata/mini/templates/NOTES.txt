@@ -1,0 +1,1 @@
+Installed {{ include "mini.name" . }}.

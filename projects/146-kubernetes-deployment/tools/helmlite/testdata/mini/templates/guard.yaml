@@ -1,0 +1,5 @@
+{{- if .Values.explode }}{{ fail "boom: explode is set" }}{{ end }}
+{{- $n := required "count is required" .Values.count }}
+kind: Counted
+count: {{ $n }}
+big: {{ gt (int .Values.count) 2 }}

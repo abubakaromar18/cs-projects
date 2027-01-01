@@ -1,0 +1,28 @@
+# Local / development profile, e.g. for kind or minikube:
+#   helm install webapp-dev chart/webapp -f examples/values-dev.yaml
+replicaCount: 1
+
+image:
+  tag: latest
+  pullPolicy: Always
+
+config:
+  APP_ENV: development
+  LOG_LEVEL: debug
+
+# Fine for a throwaway cluster only: real secrets never go in a values file.
+secrets:
+  data:
+    DATABASE_URL: postgres://dev:dev@postgres:5432/app
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
+
+probes:
+  startup:
+    enabled: false
+    path: /healthz

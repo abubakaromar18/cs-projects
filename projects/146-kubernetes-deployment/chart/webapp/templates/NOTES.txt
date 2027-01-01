@@ -1,0 +1,26 @@
+{{ include "webapp.fullname" . }} {{ .Chart.AppVersion }} is deployed to namespace {{ .Release.Namespace }}.
+
+{{- if .Values.ingress.enabled }}
+
+Open the application:
+{{- range .Values.ingress.hosts }}
+  http{{ if $.Values.ingress.tls }}s{{ end }}://{{ .host }}{{ (index .paths 0).path }}
+{{- end }}
+{{- else if eq .Values.service.type "LoadBalancer" }}
+
+Get the external address (it can take a minute to appear):
+  kubectl get svc -n {{ .Release.Namespace }} {{ include "webapp.fullname" . }} -w
+{{- else }}
+
+Reach the application from your machine:
+  kubectl port-forward -n {{ .Release.Namespace }} svc/{{ include "webapp.fullname" . }} 8080:{{ .Values.service.port }}
+  curl http://127.0.0.1:8080{{ .Values.probes.readiness.path }}
+{{- end }}
+
+{{- if .Values.autoscaling.enabled }}
+
+Autoscaling between {{ .Values.autoscaling.minReplicas }} and {{ .Values.autoscaling.maxReplicas }} replicas:
+  kubectl get hpa -n {{ .Release.Namespace }} {{ include "webapp.fullname" . }} -w
+{{- end }}
+
+Verify the release: helm test {{ .Release.Name }} -n {{ .Release.Namespace }}

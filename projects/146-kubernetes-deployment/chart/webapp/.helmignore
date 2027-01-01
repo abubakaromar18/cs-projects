@@ -1,0 +1,12 @@
+# Patterns to ignore when packaging the chart (helm package).
+.DS_Store
+.git/
+.gitignore
+*.swp
+*.bak
+*.tmp
+*.orig
+*~
+# Note: do not add a bare `tests/` pattern here. Helm matches it against
+# directory base names, which would also drop templates/tests/ (the
+# `helm test` hook) from the packaged chart.
