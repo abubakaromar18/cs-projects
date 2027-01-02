@@ -155,3 +155,4 @@ A collection of computer science projects across 20 areas and 40+ languages, fro
 | 144 | [Log Analyzer](projects/144-log-analyzer/) | Go | Intermediate |
 | 145 | [Habit Tracker (iOS)](projects/145-habit-tracker-ios/) | Swift (SwiftUI) | Intermediate |
 | 146 | [Kubernetes Deployment](projects/146-kubernetes-deployment/) | Helm | Intermediate |
+| 147 | [Vector Clocks Demo](projects/147-vector-clocks-demo/) | Elixir | Intermediate |
